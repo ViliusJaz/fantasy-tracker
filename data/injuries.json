@@ -6248,6 +6248,13 @@
               "status": "uncertain",
               "return": "Round 16",
               "comment": "DNP in Rounds 10-15 (coach's decision).Played in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T19:10+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 10-15 (coach's decision).Played in the domestic league (12.07)"
             }
           ]
         }
@@ -15622,13 +15629,20 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-11",
           "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "expected",
+              "return": "Round 16",
+              "comment": "Expected to return to lineup after DNP in Round 15 (undisclosed). DNP in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T19:10+01:00",
+              "status": "ready",
               "return": "Round 16",
               "comment": "Expected to return to lineup after DNP in Round 15 (undisclosed). DNP in the domestic league (12.07)"
             }
@@ -26965,6 +26979,13 @@
               "status": "uncertain",
               "return": "Round 16",
               "comment": "DNP in Rounds 12-15 (coach's decision). Played in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T19:10+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 12-15 (coach's decision). Played in the domestic league (12.07)"
             }
           ]
         }
@@ -27648,5 +27669,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-11T16:30:04"
+  "updatedAt": "2026-12-11T19:10:12"
 }
