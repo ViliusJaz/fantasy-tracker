@@ -760,6 +760,13 @@
               "status": "doubtful",
               "return": "Round 16",
               "comment": "Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision)"
             }
           ]
         }
@@ -2880,6 +2887,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "doubtful",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster after travelling with the team for Round 15 following DNP in Round 14 (national team duties). DNP in the domestic league (12.06)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "out",
               "return": "Round 16",
               "comment": "Not included in 12-man roster after travelling with the team for Round 15 following DNP in Round 14 (national team duties). DNP in the domestic league (12.06)"
             }
@@ -22400,7 +22414,7 @@
         },
         {
           "start": "2026-11-25",
-          "end": null,
+          "end": "2026-12-11",
           "lastSeen": "2026-12-11",
           "updates": [
             {
@@ -22414,6 +22428,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "expected",
+              "return": "Round 16",
+              "comment": "Practiced ahead of Round 16 and played in the domestic league (12.06) after DNP in Round 14-15 (back)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "ready",
               "return": "Round 16",
               "comment": "Practiced ahead of Round 16 and played in the domestic league (12.06) after DNP in Round 14-15 (back)"
             }
@@ -23550,13 +23571,20 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-11",
           "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "uncertain",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Round 15 (coach's decision). Played in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "ready",
               "return": "Round 16",
               "comment": "Not included in 12-man roster in Round 15 (coach's decision). Played in the domestic league (12.07)"
             }
@@ -25163,6 +25191,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "game-time",
+              "return": "Round 16",
+              "comment": "Practiced ahead of Round 16 after DNP in Rounds 10-15 (hamstring injury). DNP in the domestic league (12.06)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "out",
               "return": "Round 16",
               "comment": "Practiced ahead of Round 16 after DNP in Rounds 10-15 (hamstring injury). DNP in the domestic league (12.06)"
             }
@@ -26849,6 +26884,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Round 16 (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Davion Mintz",
@@ -27577,7 +27626,27 @@
       ],
       "name": "Aleksandr Vezenkov",
       "club": "Olympiacos"
+    },
+    "12213": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T16:30+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Suffered an injury in Round 15, not in 12-man roster in Round 16"
+            }
+          ]
+        }
+      ],
+      "name": "Metecan Birsen",
+      "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-11T15:27:58"
+  "updatedAt": "2026-12-11T16:30:04"
 }
