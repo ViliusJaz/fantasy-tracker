@@ -212,3 +212,20 @@ def test_site_commits_are_linked_so_pushes_carry_only_changes(github):
     assert publish(mac, FAKE_PLAYER="3").returncode == 0
     assert git(github.origin, "log", "-1", "--format=%P", "gh-pages") == second
     assert "took " in run.stdout and "upload" in run.stdout  # the timing summary
+
+
+def test_a_leftover_file_the_other_device_pushed_does_not_stop_every_run(github):
+    """Nov 26: a run lost the lock after writing a round's archive, the phone pushed the same files,
+    and git refused to pull over the leftovers in every later run for two weeks."""
+    mac, phone = github("mac"), github("phone")
+    rel = Path("data/archive/round-14.json.gz")
+    for device in (mac, phone):
+        (device / rel).parent.mkdir(parents=True, exist_ok=True)
+        (device / rel).write_bytes(b"round 14")
+    git(phone, "add", str(rel))
+    git(phone, "commit", "-q", "-m", "Record lineups and injuries")
+    git(phone, "push", "-q", "origin", "HEAD:main")
+    run = publish(mac, FAKE_PLAYER="7")
+    assert run.returncode == 0, run.stdout + run.stderr
+    assert "dropping data/archive/round-14.json.gz" in run.stdout
+    assert injured(github) == {"7"} and remote_file(github, "main", str(rel)) == "round 14"

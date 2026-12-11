@@ -142,6 +142,20 @@ publish_health_only() {
   fi
 }
 
+# New files in data/ that a run wrote but never committed (it lost the lock, or failed after the
+# build) and that another device has pushed since: git will not pull over them, and every later
+# run stopped there (Nov 26 - Dec 11). GitHub's copy wins; the build rewrites what it needs to.
+drop_pushed_leftovers() {
+  local f
+  git fetch -q origin main || return 0
+  git ls-files --others --exclude-standard -z -- data | while IFS= read -r -d '' f; do
+    if git cat-file -e "origin/main:$f" 2>/dev/null; then
+      say "dropping $f: written here but never committed, and GitHub has it"
+      rm -f -- "$f"
+    fi
+  done
+}
+
 lap() {  # how long each step took, for the summary at the end of a run
   local now
   now=$(date +%s)
@@ -172,6 +186,7 @@ main() {
 
   if [ -z "$DRY_RUN" ]; then
     acquire_lock
+    drop_pushed_leftovers
     git pull -q --rebase --autostash origin main
   fi
   pages_seen=$(git ls-remote origin refs/heads/gh-pages | cut -f1)

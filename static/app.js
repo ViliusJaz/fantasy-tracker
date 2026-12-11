@@ -1128,7 +1128,10 @@ function skeletonTable(rows = 8) {
 
 function stamp() {
   const d = STATIC && dataTime ? new Date(dataTime) : new Date();
-  return t("updated", { t: `${pad(d.getHours())}:${pad(d.getMinutes())}` });
+  const time = `${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  // an older build shows its date, so a site that stopped updating does not look current
+  const today = d.toDateString() === new Date().toDateString();
+  return t("updated", { t: today ? time : `${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${time}` });
 }
 
 // Injury status in BasketNews' own words: "Out" on .com, "Nežaidžia" on .lt.
