@@ -1282,12 +1282,12 @@
   "35184": {
     "name": "Agustin Ubal",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "37156": {
     "name": "Alan Dokossi",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "38522": {
     "name": "Alvaro Cardenas",
@@ -1312,7 +1312,7 @@
   "14714": {
     "name": "Burak Yildizli",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "38702": {
     "name": "Francesco Ferrari",
@@ -1457,7 +1457,7 @@
   "21024": {
     "name": "John Dibartolomeo",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "10026": {
     "name": "Aleksandr Vezenkov",
@@ -1472,7 +1472,7 @@
   "22863": {
     "name": "Ercan Osmani",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "22859": {
     "name": "Terry Tarpey",
@@ -1507,7 +1507,7 @@
   "34680": {
     "name": "Clement Frisch",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "37625": {
     "name": "Mitar Bosnjakovic",
@@ -1527,7 +1527,7 @@
   "39598": {
     "name": "Matteo Baiocchi",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "35494": {
     "name": "Nikolaos Plotas",
@@ -1612,7 +1612,7 @@
   "19020": {
     "name": "Josep Puerto",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "35869": {
     "name": "George Papas",
@@ -1637,7 +1637,7 @@
   "39633": {
     "name": "Jovan Bikic",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "16649": {
     "name": "Nobel Boungou-Colo",
@@ -1707,7 +1707,7 @@
   "35269": {
     "name": "Yagiz Aksu",
     "url": null,
-    "checked": "2026-11-22"
+    "checked": "2026-12-11"
   },
   "17059": {
     "name": "Dwight Powell",
@@ -1747,6 +1747,11 @@
   "6702": {
     "name": "Rodrigue Beaubois",
     "url": "https://www.proballers.com/basketball/player/24501/rodrigue-beaubois",
+    "checked": "2026-12-11"
+  },
+  "42371": {
+    "name": "Ze'rik Onyema",
+    "url": null,
     "checked": "2026-12-11"
   }
 }
