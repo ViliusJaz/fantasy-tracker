@@ -3620,7 +3620,7 @@
         },
         {
           "start": "2026-11-09",
-          "end": null,
+          "end": "2026-12-11",
           "lastSeen": "2026-12-11",
           "updates": [
             {
@@ -3683,6 +3683,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "expected",
+              "return": "Round 16",
+              "comment": "Suffered oblique muscle tear (11.09). Return to action in the domestic league (12.06-08)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T20:29+01:00",
+              "status": "ready",
               "return": "Round 16",
               "comment": "Suffered oblique muscle tear (11.09). Return to action in the domestic league (12.06-08)"
             }
@@ -3926,6 +3933,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Round 1-15 (coach's decision). Played in the domestic league (12.08)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T20:29+01:00",
+              "status": "out",
               "return": "Round 16",
               "comment": "DNP in Round 1-15 (coach's decision). Played in the domestic league (12.08)"
             }
@@ -9734,6 +9748,13 @@
               "status": "game-time",
               "return": "Round 16",
               "comment": "Practiced at full strength ahead of Round 15 but DNP (ankle injury). Played in the domestic league (12.05)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T20:29+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Practiced at full strength ahead of Round 15 but DNP (ankle injury). Played in the domestic league (12.05)"
             }
           ]
         }
@@ -15346,6 +15367,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 2-15 (coach's decision). DNP in the domestic league (12.05)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T20:29+01:00",
+              "status": "out",
               "return": "Round 16",
               "comment": "DNP in Rounds 2-15 (coach's decision). DNP in the domestic league (12.05)"
             }
@@ -24140,7 +24168,7 @@
         },
         {
           "start": "2026-11-15",
-          "end": null,
+          "end": "2026-12-11",
           "lastSeen": "2026-12-11",
           "updates": [
             {
@@ -24182,6 +24210,13 @@
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "expected",
+              "return": "Round 16",
+              "comment": "DNP in Round 12-15 (muscle strain of his left abdominal wall). Played in the domestic league (12.06-08)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T20:29+01:00",
+              "status": "ready",
               "return": "Round 16",
               "comment": "DNP in Round 12-15 (muscle strain of his left abdominal wall). Played in the domestic league (12.06-08)"
             }
@@ -24984,13 +25019,20 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-11",
           "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-12-11",
               "at": "2026-12-11T13:31+01:00",
               "status": "expected",
+              "return": "Round 16",
+              "comment": "Expected to play in Round 16 after DNP in the domestic league (illness) (12.08)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T20:29+01:00",
+              "status": "ready",
               "return": "Round 16",
               "comment": "Expected to play in Round 16 after DNP in the domestic league (illness) (12.08)"
             }
@@ -27739,5 +27781,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-11T19:25:54"
+  "updatedAt": "2026-12-11T20:29:02"
 }
