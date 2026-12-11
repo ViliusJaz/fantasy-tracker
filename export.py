@@ -52,7 +52,10 @@ BUILD = OUT.with_name(OUT.name + ".new")  # built here, moved to OUT only when t
 LANGS = ("lt", "en")
 RUN_TTL = 3 * 60 * 60        # one run fetches everything once
 # new Wikidata lookups per run; the rest wait for the next runs
-PROBALLERS_LOOKUPS = int(os.environ.get("FT_PROBALLERS_LOOKUPS", 6))
+# Wikidata lookups for Proballers links per run (see proballers_for). The phone does none: they
+# cost seconds and megabytes of mobile data (BasketNews player pages for birth dates); the Mac's
+# runs find the links, which reach the phone through data/proballers.json.
+PROBALLERS_LOOKUPS = int(os.environ.get("FT_PROBALLERS_LOOKUPS") or (0 if health.device() == "phone" else 6))
 GENERATED = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 # Every page of one run should come from the same BasketNews answers.
