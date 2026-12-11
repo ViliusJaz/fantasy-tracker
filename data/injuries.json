@@ -27557,7 +27557,27 @@
       ],
       "name": "Collin Malcolm",
       "club": "Anadolu Efes Istanbul"
+    },
+    "10026": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T15:27+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out because of biceps muscle spasm"
+            }
+          ]
+        }
+      ],
+      "name": "Aleksandr Vezenkov",
+      "club": "Olympiacos"
     }
   },
-  "updatedAt": "2026-12-11T14:32:40"
+  "updatedAt": "2026-12-11T15:27:58"
 }
