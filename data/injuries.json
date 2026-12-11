@@ -27537,7 +27537,27 @@
       ],
       "name": "Aliou Diarra",
       "club": "Virtus Bologna"
+    },
+    "36151": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T14:32+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Tore right hamstring in Round 16. Set to miss 4-6 weeks."
+            }
+          ]
+        }
+      ],
+      "name": "Collin Malcolm",
+      "club": "Anadolu Efes Istanbul"
     }
   },
-  "updatedAt": "2026-12-11T13:31:08"
+  "updatedAt": "2026-12-11T14:32:40"
 }
