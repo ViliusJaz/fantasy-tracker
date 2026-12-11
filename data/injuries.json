@@ -5,7 +5,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -53,6 +53,13 @@
               "at": "2026-11-21T07:35+01:00",
               "status": "out",
               "return": "Round 14",
+              "comment": "Out indefinitely (rehab after surgery)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
               "comment": "Out indefinitely (rehab after surgery)"
             }
           ]
@@ -369,6 +376,20 @@
               "comment": "DNP in Rounds 1-13 (coach's decision).Played in the domestic league (11.22)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision)."
+            }
+          ]
         }
       ],
       "name": "David Mutaf",
@@ -619,7 +640,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-29",
@@ -732,6 +753,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 1-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "doubtful",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-14 (coach's decision)"
             }
           ]
         }
@@ -979,7 +1007,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-24",
@@ -994,19 +1022,26 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision) after playing 6 minutes in Round 15 and DNP in Round 14."
             }
           ]
         }
       ],
       "name": "Patrick Baldwin Jr.",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "39633": {
       "episodes": [
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1090,12 +1125,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
         }
       ],
       "name": "Jovan Bikic",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "40274": {
       "episodes": [
@@ -1489,7 +1531,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-20",
@@ -1525,19 +1567,26 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 13-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2."
             }
           ]
         }
       ],
       "name": "Nikola Djurisic",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "39021": {
       "episodes": [
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1621,12 +1670,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
         }
       ],
       "name": "Vojin Medarevic",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "35325": {
       "episodes": [
@@ -1708,7 +1764,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1785,19 +1841,26 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
         }
       ],
       "name": "Aleksej Nedeljkovic",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "40278": {
       "episodes": [
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1881,12 +1944,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
         }
       ],
       "name": "Ognjen Simjanovski",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "12276": {
       "episodes": [
@@ -2092,7 +2162,7 @@
         },
         {
           "start": "2026-11-10",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -2178,6 +2248,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 after DNP in Rounds 1-13 (hamstring, might leave the team)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -2237,7 +2314,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2278,6 +2355,13 @@
               "at": "2026-11-20T08:47+01:00",
               "status": "out",
               "return": "Round 14",
+              "comment": "Out indefinitely, as he continues rehab after Achilles injury."
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
               "comment": "Out indefinitely, as he continues rehab after Achilles injury."
             }
           ]
@@ -2727,7 +2811,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-13",
@@ -2791,6 +2875,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "doubtful",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster after travelling with the team for Round 15 following DNP in Round 14 (national team duties). DNP in the domestic league (12.06)"
             }
           ]
         }
@@ -3024,7 +3115,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -3234,6 +3325,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 2-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 2-16 (coach's decision)"
             }
           ]
         }
@@ -3406,7 +3504,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -3422,6 +3520,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (coach's decision)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -3502,7 +3607,7 @@
         {
           "start": "2026-11-09",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-09",
@@ -3559,12 +3664,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "Suffered oblique muscle tear (11.09)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "expected",
+              "return": "Round 16",
+              "comment": "Suffered oblique muscle tear (11.09). Return to action in the domestic league (12.06-08)"
             }
           ]
         }
       ],
       "name": "Tosan Evbuomwan",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "40765": {
       "episodes": [
@@ -3787,7 +3899,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -3795,12 +3907,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Round 1-15 (coach's decision). Played in the domestic league (12.08)"
             }
           ]
         }
       ],
       "name": "Abdu Kone",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "34749": {
       "episodes": [
@@ -3925,7 +4044,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -3933,12 +4052,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "Was included in 12-man roster for Round 14, but did not play after left knee injury"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury)"
             }
           ]
         }
       ],
       "name": "Yoan Makoundou",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "34954": {
       "episodes": [
@@ -3972,7 +4098,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-22",
@@ -3994,12 +4120,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22)"
             }
           ]
         }
       ],
       "name": "Josh Nebo",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "37782": {
       "episodes": [
@@ -4162,7 +4295,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-29",
@@ -4232,6 +4365,13 @@
               "at": "2026-11-20T08:47+01:00",
               "status": "out",
               "return": "Round 14",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -4342,7 +4482,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-06",
@@ -4434,6 +4574,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 10-13 (coach's decision). Played in the domestic league (11.21)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision)"
             }
           ]
         }
@@ -4596,7 +4743,7 @@
         },
         {
           "start": "2026-11-12",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -4668,6 +4815,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 11-13 (coach's decision). Played in the domestic league (11.21)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -4769,7 +4923,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -4832,6 +4986,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.07)"
             }
           ]
         }
@@ -5069,6 +5230,20 @@
               "comment": "Played in Round 11 after DNP in Rounds 7-10 (coach's decision) . Played in the domestic league (11.14)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Out for Round 16 (quadriceps strain)"
+            }
+          ]
         }
       ],
       "name": "Tomer Ginat",
@@ -5167,7 +5342,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-29",
@@ -5237,6 +5412,13 @@
               "at": "2026-11-20T08:47+01:00",
               "status": "out",
               "return": "Round 14",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -5967,7 +6149,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-06",
@@ -6045,6 +6227,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 10-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 10-15 (coach's decision).Played in the domestic league (12.07)"
             }
           ]
         }
@@ -6098,7 +6287,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-30",
@@ -6147,6 +6336,13 @@
               "at": "2026-11-25T10:19+01:00",
               "status": "out",
               "return": "Round 15",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -6415,7 +6611,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -6431,6 +6627,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (coach's decision)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -6540,7 +6743,7 @@
         {
           "start": "2026-10-24",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-24",
@@ -6660,12 +6863,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 1-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "doubtful",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Rounds 1-15 (coach's decision)."
             }
           ]
         }
       ],
       "name": "Georgios Bourneles",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "14020": {
       "episodes": [
@@ -6898,10 +7108,24 @@
               "comment": "Only registered in Round 13. Played in Round 12. DNP in the domestic league (11.22)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Round 15 (coach's decision). DNP in the domestic league (12.06)"
+            }
+          ]
         }
       ],
       "name": "Bryant Dunston",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "35250": {
       "episodes": [
@@ -7027,7 +7251,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-29",
@@ -7140,12 +7364,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 1-13 (coach's decision). Played in the domestic league (11.22)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "doubtful",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 1-15 (coach's decision). DNP in the domestic league (12.06)"
             }
           ]
         }
       ],
       "name": "Antonios Karagiannidis",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "12245": {
       "episodes": [
@@ -7436,7 +7667,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -7667,12 +7898,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 1-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "doubtful",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Rounds 1-15 (coach's decision). Played in the domestic league (12.06)"
             }
           ]
         }
       ],
       "name": "George Papas",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "35494": {
       "episodes": [
@@ -7889,7 +8127,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -7959,12 +8197,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
         }
       ],
       "name": "Ioannis Kouzeloglou",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "24328": {
       "episodes": [
@@ -8191,7 +8436,7 @@
         },
         {
           "start": "2026-11-23",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -8207,6 +8452,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (knee swelling)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -8219,7 +8471,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -8415,12 +8667,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 1-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Rounds 1-15 (coach's decision)"
             }
           ]
         }
       ],
       "name": "Iason Varvaritis",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "35591": {
       "episodes": [
@@ -8510,7 +8769,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -8586,6 +8845,13 @@
               "at": "2026-11-25T10:19+01:00",
               "status": "out",
               "return": "Round 15",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -9032,6 +9298,20 @@
               "comment": "Included in 12-man roster for Round 14 after DNP in Round 13 (coach's decision). DNP in the domestic league (11.22)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (undisclosed)"
+            }
+          ]
         }
       ],
       "name": "Maozinha Pereira",
@@ -9123,7 +9403,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-16",
@@ -9145,12 +9425,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Out indefinitely, as he has been deregistered from EuroLeague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Out indefinitely, as he has been deregistered from EuroLeague roster"
             }
           ]
         }
       ],
       "name": "Joffrey Lauvergne",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "16598": {
       "episodes": [
@@ -9237,7 +9524,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9391,19 +9678,26 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 1-13 (ankle injury). DNP in the domestic league (11.22)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "game-time",
+              "return": "Round 16",
+              "comment": "Practiced at full strength ahead of Round 15 but DNP (ankle injury). Played in the domestic league (12.05)"
             }
           ]
         }
       ],
       "name": "Derek Willis",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "23792": {
       "episodes": [
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9445,6 +9739,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Out indefinitely with a torn ACL"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely with a torn ACL"
             }
           ]
         }
@@ -9477,7 +9778,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-29",
@@ -9519,6 +9820,13 @@
               "at": "2026-11-21T07:35+01:00",
               "status": "out",
               "return": "Round 14",
+              "comment": "Out indefinitely after a complete rupture of the plantar fascia in left foot (10.30)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
               "comment": "Out indefinitely after a complete rupture of the plantar fascia in left foot (10.30)"
             }
           ]
@@ -10006,7 +10314,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -10014,6 +10322,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (national team duties)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
             }
           ]
         }
@@ -10295,7 +10610,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-12",
@@ -10359,6 +10674,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 11-13 (coach's decision). DNP in the domestic league (11.22)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision)"
             }
           ]
         }
@@ -10830,6 +11152,20 @@
               "comment": "Only included in 12-man roster in Round 13. DNP in the domestic league (11.22)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Kaodirichi Akobundu-Ehiogu",
@@ -11181,7 +11517,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-22",
@@ -11196,6 +11532,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 8-16 (coach's decision)"
             }
           ]
         }
@@ -11276,7 +11619,7 @@
         },
         {
           "start": "2026-10-17",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -11362,6 +11705,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (Aggravated previous hamstring injury in Round 6)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -11573,7 +11923,7 @@
         },
         {
           "start": "2026-11-04",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -11631,6 +11981,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Out indefinitely (left calf tear)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -11883,6 +12240,20 @@
               "comment": "Included in 12-man roster after DNP in Round 11 (coach's decision)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Tobias Jensen",
@@ -11893,7 +12264,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-29",
@@ -12097,6 +12468,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 1-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-16 (coach's decision)"
             }
           ]
         }
@@ -12109,7 +12487,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-29",
@@ -12341,6 +12719,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 1-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision)"
             }
           ]
         }
@@ -12619,7 +13004,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -12627,6 +13012,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 1-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision)"
             }
           ]
         }
@@ -12897,7 +13289,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-24",
@@ -12912,6 +13304,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 14-16 (coach's decision)"
             }
           ]
         }
@@ -13174,7 +13573,7 @@
         },
         {
           "start": "2026-11-25",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -13183,6 +13582,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Not in 12-man roster in Round 14 (coach's decision)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -13391,7 +13797,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-13",
@@ -13455,6 +13861,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 1-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 1-15 (coach's decision). DNP in the domestic league (12.07)"
             }
           ]
         }
@@ -13607,7 +14020,7 @@
         {
           "start": "2026-10-31",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-31",
@@ -13684,6 +14097,13 @@
               "at": "2026-11-25T10:19+01:00",
               "status": "out",
               "return": "Round 15",
+              "comment": "Out for eight weeks and at least until Round 21 (bone bruise, 11.09)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
               "comment": "Out for eight weeks and at least until Round 21 (bone bruise, 11.09)"
             }
           ]
@@ -13942,7 +14362,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -13950,6 +14370,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 12-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 12-16 (coach's decision)"
             }
           ]
         }
@@ -14241,7 +14668,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -14249,6 +14676,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 2-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 2-16 (coach's decision)"
             }
           ]
         }
@@ -14407,7 +14841,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-13",
@@ -14436,12 +14870,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Out indefinitely with a left thigh injury"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 as he continues to recover from a left thigh injury."
             }
           ]
         }
       ],
       "name": "Kenneth Faried",
-      "club": "Kosner Baskonia Vitoria-Gasteiz"
+      "club": "Kosner Baskonia"
     },
     "34680": {
       "episodes": [
@@ -14571,7 +15012,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-29",
@@ -14635,19 +15076,26 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
         }
       ],
       "name": "Mitar Bosnjakovic",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "40279": {
       "episodes": [
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-09-29",
@@ -14837,12 +15285,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Not included in 12-man roster after DNP in Rounds 2-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 2-15 (coach's decision). DNP in the domestic league (12.05)"
             }
           ]
         }
       ],
       "name": "Uros Danilovic",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "24103": {
       "episodes": [
@@ -14869,7 +15324,7 @@
         },
         {
           "start": "2026-11-23",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -14885,6 +15340,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (left foot injury)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -15143,6 +15605,20 @@
               "comment": "Included in 12-man roster for Round 10. Theis was also in the roster for Round 9, but didn't play (coach's decision)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "expected",
+              "return": "Round 16",
+              "comment": "Expected to return to lineup after DNP in Round 15 (undisclosed). DNP in the domestic league (12.07)"
+            }
+          ]
         }
       ],
       "name": "Daniel Theis",
@@ -15314,7 +15790,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-20",
@@ -15350,19 +15826,26 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Round 13 and in the domestic league (11.22) (calf strain)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out for Round 16 (calf strain)"
             }
           ]
         }
       ],
       "name": "Lamar Stevens",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "17917": {
       "episodes": [
         {
           "start": "2026-10-01",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-01",
@@ -15458,7 +15941,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -15481,6 +15964,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 13-14 (undisclosed)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -15795,6 +16285,20 @@
               "comment": "DNP in Round 9 (coach's decision). Played in the domestic league (11.03)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely after thumb surgery (12.03)"
+            }
+          ]
         }
       ],
       "name": "MarJon Beauchamp",
@@ -16058,6 +16562,20 @@
               "comment": "DNP in Round 10 and domestic league on Sunday (right foot injury)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Mouhamadou Gueye",
@@ -16088,7 +16606,7 @@
         },
         {
           "start": "2026-10-23",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -16167,6 +16685,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Out after suffering a right thigh muscle injury in Round 7. Expected return in late November. DNP in the domestic league (11.22)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -16207,7 +16732,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-20",
@@ -16320,12 +16845,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Underwent a left knee meniscus injury, expected to be sidelined until the end of April."
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Underwent a left knee meniscus injury, expected to be sidelined until the end of April."
             }
           ]
         }
       ],
       "name": "Jean Montero",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "24143": {
       "episodes": [
@@ -16936,7 +17468,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-07",
@@ -17014,6 +17546,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March."
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March."
             }
           ]
         }
@@ -17026,7 +17565,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-07",
@@ -17188,12 +17727,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely after undergoing ankle surgery on Nov. 10"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out indefinitely after undergoing ankle surgery on Nov. 10"
             }
           ]
         }
       ],
       "name": "Stefan Miljenovic",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "35766": {
       "episodes": [
@@ -17304,7 +17850,7 @@
         {
           "start": "2026-10-12",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-12",
@@ -17508,6 +18054,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 8-14 (undisclosed injury)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Hamstring injury."
             }
           ]
         }
@@ -17805,6 +18358,20 @@
               "status": "ready",
               "return": "Round 14",
               "comment": "Included in 12-man lineup for Round 14 after DNP in Round 13 (coach's decision)"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Was registered in 12-man roster in Round 16 but DNP (coach's decision)"
             }
           ]
         }
@@ -18154,7 +18721,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -18170,6 +18737,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (undisclosed)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -18329,7 +18903,7 @@
         {
           "start": "2026-11-15",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-15",
@@ -18386,6 +18960,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 7-13 (coach's decision). Played in the domestic league (11.21)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (personal reasons) after DNP in Rounds 7-15 (coach's decision)."
             }
           ]
         }
@@ -18635,7 +19216,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-22",
@@ -18657,6 +19238,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months"
             }
           ]
         }
@@ -18912,7 +19500,7 @@
         {
           "start": "2026-10-27",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-27",
@@ -19039,12 +19627,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 8-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Rounds 8-15 (coach's decision). Played in the domestic league (12.06)"
             }
           ]
         }
       ],
       "name": "Dimitris Moraitis",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "39699": {
       "episodes": [
@@ -19237,7 +19832,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -19260,6 +19855,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 12-14 (undisclosed)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -19327,7 +19929,7 @@
         {
           "start": "2026-10-14",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-14",
@@ -19440,12 +20042,19 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (national team duties) after DNP in Rounds 6-13."
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out for Round 16 (coach's decision) after DNP in Rounds 6-15"
             }
           ]
         }
       ],
       "name": "Tyler Dorsey",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "36942": {
       "episodes": [
@@ -19640,7 +20249,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-19",
@@ -19683,6 +20292,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (national team duties) after DNP in Round 13 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Round 13-15 (coach's decision). Played in the domestic league (12.07)"
             }
           ]
         }
@@ -19934,6 +20550,20 @@
               "comment": "Included in 12-man roster after DNP in Round 6."
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (undisclosed)"
+            }
+          ]
         }
       ],
       "name": "Jae Crowder",
@@ -19966,6 +20596,20 @@
               "status": "ready",
               "return": "Round 7",
               "comment": "Included in 12-man roster after DNP in Round 6."
+            }
+          ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (traveled to US)"
             }
           ]
         }
@@ -20203,6 +20847,20 @@
               "comment": "Expected to be ready for Round 14 after DNP in Rounds 12-13 (coach's decision). DNP in the domestic league (ankle injury)(11.22)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Maodo Lo",
@@ -20310,7 +20968,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -20326,6 +20984,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (undisclosed)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -20681,10 +21346,24 @@
               "comment": "Included in 12-man roster after DNP in Round 8 (coach's decision)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out for Round 16, suffered left hamstring injury in FIBA game vs. Georgia (11.26). Expected to be out for 2-3 weeks"
+            }
+          ]
         }
       ],
       "name": "Konstantinos Mitoglou",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "24406": {
       "episodes": [
@@ -20763,10 +21442,24 @@
               "comment": "DNP in Round 7 (physical discomfort).Played in the domestic league (10.24)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Eye injury"
+            }
+          ]
         }
       ],
       "name": "Dario Brizuela",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "36365": {
       "episodes": [
@@ -20966,7 +21659,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-20",
@@ -21022,6 +21715,13 @@
               "at": "2026-11-25T10:19+01:00",
               "status": "out",
               "return": "Round 15",
+              "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
               "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
             }
           ]
@@ -21180,7 +21880,7 @@
         },
         {
           "start": "2026-11-25",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -21189,6 +21889,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "Was included in 12-man roster for Round 14 but did not play"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -21339,7 +22046,7 @@
         {
           "start": "2026-10-21",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-21",
@@ -21515,12 +22222,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 9-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out for Round 16 (concussion) after DNP in Rounds 9-15 (coach's decision)"
             }
           ]
         }
       ],
       "name": "Eleftherios Mantzoukas",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "8385": {
       "episodes": [
@@ -21687,7 +22401,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -21695,6 +22409,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Not included in 12-man roster (back)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "expected",
+              "return": "Round 16",
+              "comment": "Practiced ahead of Round 16 and played in the domestic league (12.06) after DNP in Round 14-15 (back)"
             }
           ]
         }
@@ -22163,7 +22884,7 @@
         {
           "start": "2026-10-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-25",
@@ -22297,6 +23018,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 8-14 (left foot bone injury)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Set to miss several months after undergoing foot surgery (12.03)"
             }
           ]
         }
@@ -22382,10 +23110,24 @@
               "comment": "Returned to practice and expected to return for Round 11 after DNP in Rounds 8-10 (hip injury)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (virus infection)"
+            }
+          ]
         }
       ],
       "name": "Rodions Kurucs",
-      "club": "Kosner Baskonia Vitoria-Gasteiz"
+      "club": "Kosner Baskonia"
     },
     "21642": {
       "episodes": [
@@ -22434,7 +23176,7 @@
         {
           "start": "2026-11-23",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-23",
@@ -22449,6 +23191,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (hip/psoas muscle injury)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 14-16 (hip/psoas muscle injury)"
             }
           ]
         }
@@ -22635,7 +23384,7 @@
         },
         {
           "start": "2026-11-22",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -22651,6 +23400,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 (national team duties) after DNP in Rounds 8-13 (coach's decision)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -22685,6 +23441,20 @@
               "status": "ready",
               "return": "Round 9",
               "comment": "Included in 12-man roster after DNP in Round 8 (undisclosed)"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffering a fracture to the fifth finger of his right hand"
             }
           ]
         }
@@ -22775,6 +23545,20 @@
               "status": "ready",
               "return": "Round 11",
               "comment": "DNP in Rounds 8-10 (undisclosed). Played in the domestic league (11.09)"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Round 15 (coach's decision). Played in the domestic league (12.07)"
             }
           ]
         }
@@ -23012,6 +23796,20 @@
               "comment": "Included in 12-man roster"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 due to conflict with Itoudis, per Israeli media."
+            }
+          ]
         }
       ],
       "name": "Vasilije Micic",
@@ -23022,7 +23820,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-29",
@@ -23156,6 +23954,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 11-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision)"
             }
           ]
         }
@@ -23245,7 +24050,7 @@
         {
           "start": "2026-11-15",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-15",
@@ -23281,12 +24086,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "Suffered a muscle strain of his left abdominal wall in Round 11. Out for around three weeks until Round 15"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "expected",
+              "return": "Round 16",
+              "comment": "DNP in Round 12-15 (muscle strain of his left abdominal wall). Played in the domestic league (12.06-08)"
             }
           ]
         }
       ],
       "name": "Umoja Gibson",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "35178": {
       "episodes": [
@@ -23591,7 +24403,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-10-30",
@@ -23704,6 +24516,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 10-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 10-16 (coach's decision)"
             }
           ]
         }
@@ -23804,7 +24623,7 @@
       "episodes": [
         {
           "start": "2026-11-02",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -23869,6 +24688,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Ruled out for Round 14 but is reportedly expected to return for Round 15 (left hamstring injury)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -23881,7 +24707,7 @@
         {
           "start": "2026-11-02",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-02",
@@ -23966,6 +24792,13 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out for up to three months (11.06)."
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out for up to three months (11.06)."
             }
           ]
         }
@@ -24005,7 +24838,7 @@
         },
         {
           "start": "2026-11-23",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -24028,6 +24861,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (adductor discomfort)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -24050,10 +24890,24 @@
               "comment": "Travels with the team, expected to play"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "expected",
+              "return": "Round 16",
+              "comment": "Expected to play in Round 16 after DNP in the domestic league (illness) (12.08)"
+            }
+          ]
         }
       ],
       "name": "Aleksander Balcerowski",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "21239": {
       "episodes": [
@@ -24123,7 +24977,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-19",
@@ -24159,12 +25013,19 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 13-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "Not included in 12-man roster in Rounds 13-15 (coach's decision). Played in the domestic league (12.06)"
             }
           ]
         }
       ],
       "name": "Panagiotis Kalaitzakis",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "8327": {
       "episodes": [
@@ -24240,7 +25101,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-06",
@@ -24297,6 +25158,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 10-13 and is out indefinitely (hamstring injury)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "game-time",
+              "return": "Round 16",
+              "comment": "Practiced ahead of Round 16 after DNP in Rounds 10-15 (hamstring injury). DNP in the domestic league (12.06)"
             }
           ]
         }
@@ -24607,7 +25475,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-20",
@@ -24643,19 +25511,26 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Round 13 and in the domestic league (11.22) (ankle issue), didn't travel with the team."
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Suffered a finger fracture in Round 15. Set to undergo surgery, out indefinitely"
             }
           ]
         }
       ],
       "name": "Luca Vildoza",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "21591": {
       "episodes": [
         {
           "start": "2026-11-08",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-08",
@@ -24719,12 +25594,19 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Suffered an ankle sprain in domestic league game (11.08), set to be out for six weeks until Round 18"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Will remain sidelined until the end of December after suffering an ankle sprain in a domestic league game (11.08)."
             }
           ]
         }
       ],
       "name": "Kevin Punter",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "6639": {
       "episodes": [
@@ -24854,7 +25736,7 @@
       "episodes": [
         {
           "start": "2026-11-10",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -24905,6 +25787,13 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Out indefinitely after undergoing surgery on his broken nose (11.10)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -25000,7 +25889,7 @@
         {
           "start": "2026-11-11",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-11",
@@ -25057,6 +25946,13 @@
               "status": "out",
               "return": "Round 15",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21"
             }
           ]
         }
@@ -25068,7 +25964,7 @@
       "episodes": [
         {
           "start": "2026-11-12",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -25126,6 +26022,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 12-13 (hip injury). DNP in the domestic league (11.22)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -25138,7 +26041,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-12",
@@ -25209,6 +26112,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "DNP in Rounds 11-13 (minor calf tear). DNP in the domestic league (11.21)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (calf tear)."
             }
           ]
         }
@@ -25346,7 +26256,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-25",
@@ -25354,6 +26264,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 11-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out for Round 16 after DNP in Rounds 11-15 (coach's decision)"
             }
           ]
         }
@@ -25406,7 +26323,7 @@
       "episodes": [
         {
           "start": "2026-11-13",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -25443,6 +26360,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Could be out until Round 15-17 as he's set to miss 3-4 weeks with calf injury (11.14)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -25509,7 +26433,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-16",
@@ -25558,6 +26482,13 @@
               "at": "2026-11-25T10:19+01:00",
               "status": "out",
               "return": "Round 15",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21"
             }
           ]
@@ -25653,7 +26584,7 @@
         {
           "start": "2026-11-17",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-17",
@@ -25696,6 +26627,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 12-14 (undisclosed injury)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffered a severe left ankle sprain during the domestic league game, expected to be sidelined for several weeks (12.07)"
             }
           ]
         }
@@ -25858,7 +26796,7 @@
       "episodes": [
         {
           "start": "2026-11-17",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -25902,6 +26840,13 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Not included in 12-man roster after DNP in Round 13 (coach's decision)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -25914,7 +26859,7 @@
         {
           "start": "2026-11-17",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-17",
@@ -25964,6 +26909,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Rounds 12-14 (coach's decision)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 12-15 (coach's decision). Played in the domestic league (12.07)"
             }
           ]
         }
@@ -25996,13 +26948,13 @@
         }
       ],
       "name": "Tyrique Jones",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "23781": {
       "episodes": [
         {
           "start": "2026-11-19",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -26060,6 +27012,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (dealing with discomfort, new signing)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -26096,10 +27055,24 @@
               "comment": "Navarro said he expects Butler to be ready for Round 13 after DNP in Round 12 (illness)"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out for seven days (12.10), confirmed by official team announcement (hamstring strain)"
+            }
+          ]
         }
       ],
       "name": "Jared Butler",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "34931": {
       "episodes": [
@@ -26123,10 +27096,24 @@
               "comment": "Face injury"
             }
           ]
+        },
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Out for seven days (12.10), confirmed by official team announcement (quadriceps strain)"
+            }
+          ]
         }
       ],
       "name": "David Kramer",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "17907": {
       "episodes": [],
@@ -26138,7 +27125,7 @@
         {
           "start": "2026-11-23",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-23",
@@ -26159,6 +27146,13 @@
               "at": "2026-11-25T10:19+01:00",
               "status": "out",
               "return": "Round 15",
+              "comment": "Out indefinitely with undisclosed longterm injury (11.22)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
               "comment": "Out indefinitely with undisclosed longterm injury (11.22)"
             }
           ]
@@ -26253,7 +27247,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-11-26",
+          "lastSeen": "2026-12-11",
           "updates": [
             {
               "date": "2026-11-24",
@@ -26275,6 +27269,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (left ankle sprain)"
+            },
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 16",
+              "comment": "DNP in Rounds 14-15 (left ankle sprain). DNP in the domestic league (12.07)"
             }
           ]
         }
@@ -26286,7 +27287,7 @@
       "episodes": [
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -26302,6 +27303,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (undisclosed)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -26313,7 +27321,7 @@
       "episodes": [
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -26329,6 +27337,13 @@
               "status": "uncertain",
               "return": "Round 15",
               "comment": "DNP in Round 14 (undisclosed)"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -26340,7 +27355,7 @@
       "episodes": [
         {
           "start": "2026-11-25",
-          "end": null,
+          "end": "2026-11-26",
           "lastSeen": "2026-11-26",
           "updates": [
             {
@@ -26349,13 +27364,180 @@
               "status": "out",
               "return": "Round 14",
               "comment": "Illness"
+            },
+            {
+              "date": "2026-11-26",
+              "at": null,
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
       ],
       "name": "Codi Miller-McIntyre",
       "club": "Olympiacos Piraeus"
+    },
+    "22863": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (undisclosed)"
+            }
+          ]
+        }
+      ],
+      "name": "Ercan Osmani",
+      "club": "Anadolu Efes Istanbul"
+    },
+    "42371": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Was included in 12-man roster in Rounds 15-16 but DNP (coach's decision)"
+            }
+          ]
+        }
+      ],
+      "name": "Ze'rik Onyema",
+      "club": "Armani Olimpia Milan"
+    },
+    "38465": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
+            }
+          ]
+        }
+      ],
+      "name": "Damion Baugh",
+      "club": "Kosner Baskonia"
+    },
+    "6702": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (new signing)"
+            }
+          ]
+        }
+      ],
+      "name": "Rodrigue Beaubois",
+      "club": "Paris Basketball"
+    },
+    "21026": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 15-16 (left big toe flexor injury)"
+            }
+          ]
+        }
+      ],
+      "name": "Alberto Abalde",
+      "club": "Real Madrid"
+    },
+    "19141": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
+            }
+          ]
+        }
+      ],
+      "name": "Timothe Luwawu-Cabarrot",
+      "club": "Real Madrid"
+    },
+    "36932": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "out",
+              "return": "Round 16",
+              "comment": "Ruled out for Round 16 after a left hand injury in Round 15 (fracture ruled out after MRI)"
+            }
+          ]
+        }
+      ],
+      "name": "Marcus Joshua Carr",
+      "club": "Virtus Bologna"
+    },
+    "38823": {
+      "episodes": [
+        {
+          "start": "2026-12-11",
+          "end": null,
+          "lastSeen": "2026-12-11",
+          "updates": [
+            {
+              "date": "2026-12-11",
+              "at": "2026-12-11T13:31+01:00",
+              "status": "expected",
+              "return": "Round 16",
+              "comment": "Not included in team's injury report after DNP in the domestic league (shoulder)"
+            }
+          ]
+        }
+      ],
+      "name": "Aliou Diarra",
+      "club": "Virtus Bologna"
     }
   },
-  "updatedAt": "2026-11-26T00:07:39"
+  "updatedAt": "2026-12-11T13:31:08"
 }

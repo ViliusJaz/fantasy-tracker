@@ -1317,12 +1317,12 @@
   "38702": {
     "name": "Francesco Ferrari",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "34942": {
     "name": "Justin Robinson",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "35913": {
     "name": "Kenan Kamenjas",
@@ -1347,7 +1347,7 @@
   "19539": {
     "name": "Ognjen Dobric",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "39672": {
     "name": "Rasheed Bello",
@@ -1361,8 +1361,8 @@
   },
   "39671": {
     "name": "Ruzgar Fenemen",
-    "url": null,
-    "checked": "2026-11-23"
+    "url": "https://www.proballers.com/basketball/player/286427/ruzgar-fenemen",
+    "checked": "2026-12-11"
   },
   "19143": {
     "name": "Juan Hernangomez",
@@ -1412,7 +1412,7 @@
   "12213": {
     "name": "Metecan Birsen",
     "url": null,
-    "checked": "2026-11-23"
+    "checked": "2026-12-11"
   },
   "8327": {
     "name": "Sertac Sanli",
@@ -1537,7 +1537,7 @@
   "39021": {
     "name": "Vojin Medarevic",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "17113": {
     "name": "Bandja Sy",
@@ -1547,7 +1547,7 @@
   "23364": {
     "name": "Guy Palatin",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "34630": {
     "name": "Kyle Allman",
@@ -1607,7 +1607,7 @@
   "37782": {
     "name": "Marcus Bingham Jr.",
     "url": null,
-    "checked": "2026-11-24"
+    "checked": "2026-12-11"
   },
   "19020": {
     "name": "Josep Puerto",
@@ -1743,5 +1743,10 @@
     "name": "Mady Sissoko",
     "url": null,
     "checked": "2026-11-24"
+  },
+  "6702": {
+    "name": "Rodrigue Beaubois",
+    "url": "https://www.proballers.com/basketball/player/24501/rodrigue-beaubois",
+    "checked": "2026-12-11"
   }
 }
