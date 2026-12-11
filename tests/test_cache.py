@@ -1,4 +1,5 @@
 """The persistent cache: what is kept, for how long, and that live data never is."""
+import json
 import time
 
 import pytest
@@ -96,3 +97,17 @@ def test_player_views_are_built_once_and_copied(ft, monkeypatch):
     assert ft.players(meta, 1, 1, shared=True) is ft.players(meta, 1, 1, shared=True)
     answer = {"p1": dict(answer["p1"], avgPts=6.0)}  # a new download
     assert ft.players(meta, 1, 1)["p1"]["avgPts"] == 6.0 and len(built) == 2
+
+
+def test_only_unknown_or_stale_players_need_a_wikidata_lookup(ft, clock):
+    """Every such lookup is rationed per build (export.proballers_for): weekly re-checks of players
+    with no Proballers page made mid-season builds take minutes when they were not."""
+    from backend import proballers
+    clock.set("2026-12-11T12:00:00+02:00")
+    (ft.data_dir / "proballers.json").write_text(json.dumps({
+        "a": {"name": "A", "url": "https://www.proballers.com/basketball/player/1/a", "checked": "2026-10-01"},
+        "b": {"name": "B", "url": None, "checked": "2026-12-08"},
+        "c": {"name": "C", "url": None, "checked": "2026-11-01"},
+    }))
+    need = {k: proballers.needs_lookup({"bnId": k, "id": k}) for k in ("a", "b", "c", "d")}
+    assert need == {"a": False, "b": False, "c": True, "d": True}

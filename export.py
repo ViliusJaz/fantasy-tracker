@@ -43,17 +43,16 @@ from backend.payloads.standings import rounds_payload, standings_payload
 from backend.payloads.team import team_payload
 from backend.payloads.transfers import transfers_payload
 from backend.players import players
-from backend.proballers import proballers_search, proballers_target
+from backend.proballers import needs_lookup, proballers_search, proballers_target
 from backend.sources import basketnews
 from backend.storage import archive, db, ingest, snapshots
-from backend.util import read_json_cached
 
 OUT = config.SITE_DIR
 BUILD = OUT.with_name(OUT.name + ".new")  # built here, moved to OUT only when the build is good
 LANGS = ("lt", "en")
 RUN_TTL = 3 * 60 * 60        # one run fetches everything once
 # new Wikidata lookups per run; the rest wait for the next runs
-PROBALLERS_LOOKUPS = int(os.environ.get("FT_PROBALLERS_LOOKUPS", 15))
+PROBALLERS_LOOKUPS = int(os.environ.get("FT_PROBALLERS_LOOKUPS", 6))
 GENERATED = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 # Every page of one run should come from the same BasketNews answers.
@@ -125,9 +124,11 @@ def prefetch_players(meta, ids, size=10):
 
 
 def proballers_for(info):
-    """Proballers link without a redirect endpoint; new Wikidata lookups are rationed per run."""
-    known = read_json_cached(config.PROBALLERS_FILE, {}).get(info["bnId"] or info["id"])
-    if known is None:
+    """Proballers link without a redirect endpoint. Wikidata lookups (new players, and weekly
+    re-checks of players none was found for) are rationed per run: each is a few slow requests,
+    and by mid-season unrationed re-checks made a build take minutes. The rest get a search
+    link and are looked up in a later run."""
+    if needs_lookup(info):
         with _lookup_lock:
             if _lookups["left"] <= 0:
                 return proballers_search(info)

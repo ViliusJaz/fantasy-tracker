@@ -13,13 +13,25 @@ LOG = log.get("fetch")
 _proballers_lock = threading.Lock()
 
 
+def _known(hit):
+    """A remembered answer still good: a link, or "none found" checked in the last week."""
+    return bool(hit) and bool(hit.get("url") or hit.get("checked", "") >= (clock.today() - timedelta(days=7)).isoformat())
+
+
+def needs_lookup(info):
+    """Would proballers_link ask Wikidata (a few slow requests) for this player?"""
+    with _proballers_lock:
+        cache = read_json_cached(config.PROBALLERS_FILE, {})
+    return not _known(cache.get(info["bnId"] or info["id"]))
+
+
 def proballers_link(info):
     """Direct Proballers profile URL for a player, or None when it cannot be pinned down."""
     key = info["bnId"] or info["id"]
     with _proballers_lock:
         cache = read_json_cached(config.PROBALLERS_FILE, {})
     hit = cache.get(key)
-    if hit and (hit.get("url") or hit.get("checked", "") >= (clock.today() - timedelta(days=7)).isoformat()):
+    if _known(hit):
         return hit.get("url")
     url = None
     try:
