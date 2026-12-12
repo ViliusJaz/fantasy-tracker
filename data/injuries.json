@@ -16447,6 +16447,20 @@
               "comment": "DNP in Round 3 by personal reasons.Played in the domestic league (10.05)"
             }
           ]
+        },
+        {
+          "start": "2026-12-12",
+          "end": null,
+          "lastSeen": "2026-12-12",
+          "updates": [
+            {
+              "date": "2026-12-12",
+              "at": "2026-12-12T17:52+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffered left ankle sprain in Round 16. Will be re-evaluated in three weeks"
+            }
+          ]
         }
       ],
       "name": "Marko Guduric",
@@ -28124,5 +28138,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-12T16:03:56"
+  "updatedAt": "2026-12-12T17:52:40"
 }
