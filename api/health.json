@@ -1,34 +1,34 @@
 {
  "version": 1,
- "status": "degraded",
- "lastAttempt": "2026-12-12T02:29:28+01:00",
- "lastSuccessfulUpdate": "2026-12-12T02:29:28+01:00",
- "buildDurationSeconds": 429.7,
- "basketnewsRequests": 81,
- "failedRequests": 3,
+ "status": "healthy",
+ "lastAttempt": "2026-12-12T05:28:41+01:00",
+ "lastSuccessfulUpdate": "2026-12-12T05:28:41+01:00",
+ "buildDurationSeconds": 542.8,
+ "basketnewsRequests": 104,
+ "failedRequests": 0,
  "playersProcessed": 338,
- "pagesGenerated": 2354,
- "validationWarnings": 1,
+ "pagesGenerated": 2362,
+ "validationWarnings": 0,
  "validationErrors": 0,
  "sourceStatus": {
-  "basketnews": "degraded",
+  "basketnews": "ok",
   "injuries": "ok",
   "advancedStats": "ok",
   "euroleague": "ok"
  },
  "lastSuccess": {
-  "at": "2026-12-12T02:29:28+01:00",
-  "startedAt": "2026-12-12T02:22:18+01:00",
-  "status": "degraded",
+  "at": "2026-12-12T05:28:41+01:00",
+  "startedAt": "2026-12-12T05:19:38+01:00",
+  "status": "healthy",
   "device": "mac",
-  "version": "634c5c2f73",
-  "durationSeconds": 429.7,
+  "version": "ceeb42ab85",
+  "durationSeconds": 542.8,
   "requests": {
    "basketnews": {
-    "requests": 81,
-    "retries": 15,
-    "failures": 3,
-    "bytes": 455427
+    "requests": 104,
+    "retries": 1,
+    "failures": 0,
+    "bytes": 1232870
    },
    "advanced-stats": {
     "requests": 3,
@@ -40,44 +40,31 @@
     "requests": 1,
     "retries": 0,
     "failures": 0,
-    "bytes": 101678
-   },
-   "rosters": {
-    "requests": 1,
-    "retries": 0,
-    "failures": 0,
-    "bytes": 120778
+    "bytes": 102049
    },
    "euroleague": {
     "requests": 1,
     "retries": 0,
     "failures": 0,
-    "bytes": 51553
+    "bytes": 51710
    }
   },
-  "pages": 2354,
-  "failedPages": 8,
+  "pages": 2362,
+  "failedPages": 0,
   "validation": {
-   "warnings": 1,
+   "warnings": 0,
    "errors": 0,
    "fatal": 0,
-   "issues": [
-    {
-     "level": "warning",
-     "source": "export",
-     "code": "failed-pages",
-     "message": "8 of 2358 pages failed: league/6aa6bddec90ec6ddaf50d152/draft.lt.json (UpstreamError: BasketNews nepasiekiamas: DNS lookup failed: [Errno 8] nodename nor servname provided, or not known); league/6aa6bddec90ec6ddaf50d152/records.lt.json (UpstreamError: BasketNews nepasiekiamas: DNS lookup failed: [Errno 8] nodename nor servname provided, or not known); league/6aa6bddec90ec6ddaf50d152/records.r4.lt.json (UpstreamError: BasketNews nepasiekiamas: DNS lookup failed: [Errno 8] nodename nor servname provided, or not known)"
-    }
-   ]
+   "issues": []
   },
   "sourceStatus": {
-   "basketnews": "degraded",
+   "basketnews": "ok",
    "injuries": "ok",
    "advancedStats": "ok",
    "euroleague": "ok"
   },
   "metrics": {
-   "pages": 2354,
+   "pages": 2362,
    "leagues": {
     "6aa7fe67c95ed14589bf170d": {
      "id": "6aa7fe67c95ed14589bf170d",
