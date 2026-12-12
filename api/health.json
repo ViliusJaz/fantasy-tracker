@@ -1,0 +1,189 @@
+{
+ "version": 1,
+ "status": "degraded",
+ "lastAttempt": "2026-12-12T02:29:28+01:00",
+ "lastSuccessfulUpdate": "2026-12-12T02:29:28+01:00",
+ "buildDurationSeconds": 429.7,
+ "basketnewsRequests": 81,
+ "failedRequests": 3,
+ "playersProcessed": 338,
+ "pagesGenerated": 2354,
+ "validationWarnings": 1,
+ "validationErrors": 0,
+ "sourceStatus": {
+  "basketnews": "degraded",
+  "injuries": "ok",
+  "advancedStats": "ok",
+  "euroleague": "ok"
+ },
+ "lastSuccess": {
+  "at": "2026-12-12T02:29:28+01:00",
+  "startedAt": "2026-12-12T02:22:18+01:00",
+  "status": "degraded",
+  "device": "mac",
+  "version": "634c5c2f73",
+  "durationSeconds": 429.7,
+  "requests": {
+   "basketnews": {
+    "requests": 81,
+    "retries": 15,
+    "failures": 3,
+    "bytes": 455427
+   },
+   "advanced-stats": {
+    "requests": 3,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 295044
+   },
+   "injury-report": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 101678
+   },
+   "rosters": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 120778
+   },
+   "euroleague": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 51553
+   }
+  },
+  "pages": 2354,
+  "failedPages": 8,
+  "validation": {
+   "warnings": 1,
+   "errors": 0,
+   "fatal": 0,
+   "issues": [
+    {
+     "level": "warning",
+     "source": "export",
+     "code": "failed-pages",
+     "message": "8 of 2358 pages failed: league/6aa6bddec90ec6ddaf50d152/draft.lt.json (UpstreamError: BasketNews nepasiekiamas: DNS lookup failed: [Errno 8] nodename nor servname provided, or not known); league/6aa6bddec90ec6ddaf50d152/records.lt.json (UpstreamError: BasketNews nepasiekiamas: DNS lookup failed: [Errno 8] nodename nor servname provided, or not known); league/6aa6bddec90ec6ddaf50d152/records.r4.lt.json (UpstreamError: BasketNews nepasiekiamas: DNS lookup failed: [Errno 8] nodename nor servname provided, or not known)"
+    }
+   ]
+  },
+  "sourceStatus": {
+   "basketnews": "degraded",
+   "injuries": "ok",
+   "advancedStats": "ok",
+   "euroleague": "ok"
+  },
+  "metrics": {
+   "pages": 2354,
+   "leagues": {
+    "6aa7fe67c95ed14589bf170d": {
+     "id": "6aa7fe67c95ed14589bf170d",
+     "title": "HLA 1 Divizionas",
+     "seasonYear": 2026,
+     "currentRound": 16,
+     "shownRound": 15,
+     "teams": 8,
+     "pointsTotal": 19965.0,
+     "players": 338,
+     "playersWithGames": 310
+    },
+    "6aa6bddec90ec6ddaf50d152": {
+     "id": "6aa6bddec90ec6ddaf50d152",
+     "title": "Mūsų Lyga 26-27",
+     "seasonYear": 2026,
+     "currentRound": 16,
+     "shownRound": 15,
+     "teams": 8,
+     "pointsTotal": 20142.25,
+     "players": 338,
+     "playersWithGames": 310
+    }
+   }
+  }
+ },
+ "lastFailure": {
+  "at": "2026-12-11T16:14:46+01:00",
+  "startedAt": "2026-12-11T16:14:37+01:00",
+  "status": "failed",
+  "device": "mac",
+  "version": "108768391f",
+  "durationSeconds": 8.3,
+  "requests": {
+   "basketnews": {
+    "requests": 42,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 317483
+   },
+   "advanced-stats": {
+    "requests": 2,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 226526
+   },
+   "injury-report": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 101446
+   }
+  },
+  "pages": 0,
+  "failedPages": 0,
+  "validation": {
+   "warnings": 1,
+   "errors": 0,
+   "fatal": 1,
+   "issues": [
+    {
+     "level": "warning",
+     "source": "league Mūsų Lyga 26-27",
+     "code": "points",
+     "message": "a team scored more this round than in the whole season"
+    },
+    {
+     "level": "fatal",
+     "source": "league Mūsų Lyga 26-27",
+     "code": "points-dropped",
+     "message": "league points total fell from 19667 to 17430 since the last good build"
+    }
+   ]
+  },
+  "sourceStatus": {
+   "basketnews": "ok",
+   "injuries": "ok",
+   "advancedStats": "ok",
+   "euroleague": "unused"
+  },
+  "metrics": {
+   "pages": 0,
+   "leagues": {
+    "6aa7fe67c95ed14589bf170d": {
+     "id": "6aa7fe67c95ed14589bf170d",
+     "title": "HLA 1 Divizionas",
+     "seasonYear": 2026,
+     "currentRound": 15,
+     "shownRound": 15,
+     "teams": 8,
+     "pointsTotal": 19457.25,
+     "players": 338,
+     "playersWithGames": 310
+    },
+    "6aa6bddec90ec6ddaf50d152": {
+     "id": "6aa6bddec90ec6ddaf50d152",
+     "title": "Mūsų Lyga 26-27",
+     "seasonYear": 2026,
+     "currentRound": 15,
+     "shownRound": 15,
+     "teams": 8,
+     "pointsTotal": 17430.0,
+     "players": 338,
+     "playersWithGames": 310
+    }
+   }
+  }
+ }
+}
