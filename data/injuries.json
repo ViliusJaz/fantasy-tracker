@@ -18606,10 +18606,24 @@
               "comment": "Right thigh adductor muscle injury. Traveling to Milan"
             }
           ]
+        },
+        {
+          "start": "2026-12-13",
+          "end": null,
+          "lastSeen": "2026-12-13",
+          "updates": [
+            {
+              "date": "2026-12-13",
+              "at": "2026-12-13T18:25+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffered a right leg soleus injury (12.13), out for three weeks"
+            }
+          ]
         }
       ],
       "name": "Justin Minaya",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "37284": {
       "episodes": [
@@ -28278,5 +28292,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-13T05:25:04"
+  "updatedAt": "2026-12-13T18:25:46"
 }
