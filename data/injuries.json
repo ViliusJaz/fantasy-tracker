@@ -28649,6 +28649,13 @@
               "status": "expected",
               "return": "Round 17",
               "comment": "DNP in Round 16 because of biceps muscle spasm. DNP in the domestic league (12.13); Travels with the team to Paris"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T15:44+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 because of biceps muscle spasm. DNP in the domestic league (12.13); Travels with the team to Paris"
             }
           ]
         }
@@ -28691,5 +28698,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-14T15:29:09"
+  "updatedAt": "2026-12-14T15:44:48"
 }
