@@ -7031,6 +7031,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "Not included in 12-man roster in Rounds 1-16 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T15:29+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Not included in 12-man roster in Rounds 1-16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -7558,6 +7565,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T01:23+01:00",
               "status": "doubtful",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T15:29+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 1-16 (coach's decision). DNP in the domestic league (12.13)"
             }
@@ -8113,6 +8127,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T01:23+01:00",
               "status": "doubtful",
+              "return": "Round 17",
+              "comment": "Not included in 12-man roster in Rounds 1-15 (coach's decision). DNP in the domestic league (12.06)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T15:29+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "Not included in 12-man roster in Rounds 1-15 (coach's decision). DNP in the domestic league (12.06)"
             }
@@ -20672,6 +20693,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "Ruled out for Round 16 (coach's decision) after DNP in Rounds 6-15. DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T15:29+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Didn't travel with the team."
             }
           ]
         }
@@ -28614,6 +28642,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 because of biceps muscle spasm DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T15:29+01:00",
+              "status": "expected",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 because of biceps muscle spasm. DNP in the domestic league (12.13); Travels with the team to Paris"
             }
           ]
         }
@@ -28656,5 +28691,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-14T14:07:59"
+  "updatedAt": "2026-12-14T15:29:09"
 }
