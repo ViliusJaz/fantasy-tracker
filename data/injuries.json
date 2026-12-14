@@ -3991,6 +3991,13 @@
               "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.08)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -6353,6 +6360,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "DNP in Rounds 10-16 (coach's decision).Played in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "doubtful",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 10-16 (coach's decision).DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -9520,6 +9534,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 15-16 (undisclosed)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (undisclosed). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -10919,6 +10940,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 11-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -14197,6 +14225,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "DNP in Rounds 1-16 (coach's decision). DNP in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "doubtful",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -16980,6 +17015,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -18474,6 +18516,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Hamstring injury."
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Hamstring injury. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -20110,6 +20159,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "Not included in 12-man roster in Rounds 8-16 (coach's decision). Played in the domestic league (12.06)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "doubtful",
+              "return": "Round 17",
+              "comment": "Not included in 12-man roster in Rounds 8-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -20803,6 +20859,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 13-16 (coach's decision). Played in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 13-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -21066,6 +21129,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 15-16 (undisclosed)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (undisclosed). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -21114,6 +21184,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 15-16 (traveled to US)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (traveled to US). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -21897,6 +21974,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Ruled out for Round 16, suffered left hamstring injury in FIBA game vs. Georgia (11.26). Expected to be out for 2-3 weeks"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Ruled out for Round 16, suffered left hamstring injury in FIBA game vs. Georgia (11.26). Expected to be out for 2-3 weeks. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -22000,6 +22084,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (Eye injury)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (Eye injury). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -22789,6 +22880,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Ruled out for Round 16 (concussion) after DNP in Rounds 9-15 (coach's decision)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Ruled out for Round 16 (concussion) after DNP in Rounds 9-15 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -24036,6 +24134,13 @@
               "status": "out",
               "return": "Round 17",
               "comment": "Suffering a fracture to the fifth finger of his right hand"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffering a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -24556,6 +24661,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 11-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -25125,6 +25237,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 10-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 10-16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -25643,6 +25762,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Not included in 12-man roster in Rounds 13-16 (coach's decision). Played in the domestic league (12.06)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Not included in 12-man roster in Rounds 13-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -26943,6 +27069,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Ruled out for Round 16 after DNP in Rounds 11-15 (coach's decision)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -27630,6 +27763,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 12-16 (coach's decision). Played in the domestic league (12.07)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 12-16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -28200,6 +28340,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (new signing)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "expected",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (new signing).Played in the domestic league (12.13)"
             }
           ]
         }
@@ -28281,6 +28428,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Ruled out for Round 16 after a left hand injury in Round 15 (fracture ruled out after MRI)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Ruled out for Round 16 after a left hand injury in Round 15 (fracture ruled out after MRI). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -28389,6 +28543,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Suffered an injury in Round 15, not in 12-man roster in Round 16"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T04:13+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Suffered an injury in Round 15, not in 12-man roster in Round 16. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -28397,5 +28558,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-14T01:23:32"
+  "updatedAt": "2026-12-14T04:13:49"
 }
