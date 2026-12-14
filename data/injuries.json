@@ -16039,6 +16039,20 @@
               "comment": "Expected to return to lineup after DNP in Round 15 (undisclosed). DNP in the domestic league (12.07)"
             }
           ]
+        },
+        {
+          "start": "2026-12-14",
+          "end": null,
+          "lastSeen": "2026-12-14",
+          "updates": [
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T08:55+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Expected to leave Maccabi, won't travel with the team."
+            }
+          ]
         }
       ],
       "name": "Daniel Theis",
@@ -28558,5 +28572,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-14T04:13:49"
+  "updatedAt": "2026-12-14T08:55:45"
 }
