@@ -24613,6 +24613,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 due to conflict with Itoudis, per Israeli media. DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T22:35+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 due to conflict with Itoudis, per Israeli media. DNP in the domestic league (12.12)"
             }
           ]
         }
@@ -28698,5 +28705,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-14T15:44:48"
+  "updatedAt": "2026-12-14T22:35:28"
 }
