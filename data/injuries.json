@@ -9937,6 +9937,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (ankle injury). Played in the domestic league (12.05)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T13:36+01:00",
+              "status": "expected",
+              "return": "Round 17",
+              "comment": "Traveling with the team to Istanbul after DNP in Round 16 (ankle injury)"
             }
           ]
         }
@@ -16274,6 +16281,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (calf strain)"
+            },
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T13:36+01:00",
+              "status": "expected",
+              "return": "Round 17",
+              "comment": "Traveling with the team to Istanbul after DNP in Round 16 (calf strain)"
             }
           ]
         }
@@ -20306,10 +20320,24 @@
               "comment": "Included in 12-man roster after DNP in Round 9 (coach's decision)"
             }
           ]
+        },
+        {
+          "start": "2026-12-14",
+          "end": null,
+          "lastSeen": "2026-12-14",
+          "updates": [
+            {
+              "date": "2026-12-14",
+              "at": "2026-12-14T13:36+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Coach's decision"
+            }
+          ]
         }
       ],
       "name": "Mario Nakic",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "35518": {
       "episodes": [
@@ -28572,5 +28600,5 @@
       "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-14T08:55:45"
+  "updatedAt": "2026-12-14T13:36:48"
 }
