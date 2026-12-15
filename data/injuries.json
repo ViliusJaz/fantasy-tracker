@@ -26138,6 +26138,13 @@
               "status": "expected",
               "return": "Round 17",
               "comment": "DNP in Rounds 10-16 (hamstring injury). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T13:30+01:00",
+              "status": "expected",
+              "return": "Round 17",
+              "comment": "Traveled with the team for Rounds 17-18 after DNP in Rounds 10-16 (hamstring injury). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -27897,6 +27904,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Not included in 12-man roster in Round 16 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T13:30+01:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision)"
             }
           ]
         }
@@ -28844,5 +28858,5 @@
       "club": "Crvena zvezda Meridianbet"
     }
   },
-  "updatedAt": "2026-12-15T11:33:47"
+  "updatedAt": "2026-12-15T13:30:00"
 }
