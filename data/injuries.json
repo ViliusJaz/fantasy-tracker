@@ -28943,6 +28943,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "Traveled with the team for Round 17 but is considered extremely doubtful after DNP in Round 16 because of biceps muscle spasm"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T19:21+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Traveled with the team for Round 17 but is considered extremely doubtful after DNP in Round 16 because of biceps muscle spasm"
             }
           ]
         }
@@ -29025,5 +29032,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T17:39:27"
+  "updatedAt": "2026-12-15T19:21:02"
 }
