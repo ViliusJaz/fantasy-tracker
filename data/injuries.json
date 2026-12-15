@@ -13486,7 +13486,7 @@
         },
         {
           "start": "2026-11-25",
-          "end": null,
+          "end": "2026-12-15",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -13507,6 +13507,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T19:36+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.12)"
             }
@@ -13806,6 +13813,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 14-16 (coach's decision).Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T19:36+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 14-16 (coach's decision).Played in the domestic league (12.12)"
             }
@@ -17230,6 +17244,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T19:36+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision). DNP in the domestic league (12.13)"
             }
@@ -29032,5 +29053,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T19:21:02"
+  "updatedAt": "2026-12-15T19:36:45"
 }
