@@ -5345,7 +5345,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-15",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -5359,6 +5359,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "expected",
+              "return": "Round 17",
+              "comment": "Out for Round 16 (quadriceps strain). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T19:52+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "Out for Round 16 (quadriceps strain). Played in the domestic league (12.12)"
             }
@@ -29053,5 +29060,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T19:36:45"
+  "updatedAt": "2026-12-15T19:52:26"
 }
