@@ -28179,6 +28179,13 @@
               "status": "out",
               "return": "Round 17",
               "comment": "Out for seven days (12.10), confirmed by official team announcement (quadriceps strain)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T11:33+01:00",
+              "status": "expected",
+              "return": "Round 17",
+              "comment": "Expected to return after being out due to a quadriceps strain"
             }
           ]
         }
@@ -28815,7 +28822,27 @@
       ],
       "name": "Metecan Birsen",
       "club": "Besiktas Istanbul"
+    },
+    "20829": {
+      "episodes": [
+        {
+          "start": "2026-12-15",
+          "end": null,
+          "lastSeen": "2026-12-15",
+          "updates": [
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T11:33+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Undisclosed issue"
+            }
+          ]
+        }
+      ],
+      "name": "Semi Ojeleye",
+      "club": "Crvena zvezda Meridianbet"
     }
   },
-  "updatedAt": "2026-12-15T10:46:50"
+  "updatedAt": "2026-12-15T11:33:47"
 }
