@@ -11626,6 +11626,20 @@
               "comment": "DNP in Round 1-3 (hamstring strain), included in 12-man roster for Round 4"
             }
           ]
+        },
+        {
+          "start": "2026-12-15",
+          "end": null,
+          "lastSeen": "2026-12-15",
+          "updates": [
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:47+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Not in 12-man roster in Round 17 (undisclosed)"
+            }
+          ]
         }
       ],
       "name": "Saben Lee",
@@ -11887,7 +11901,7 @@
         },
         {
           "start": "2026-11-22",
-          "end": null,
+          "end": "2026-12-15",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -11929,6 +11943,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 8-16 (coach's decision). DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:47+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Rounds 8-16 (coach's decision). DNP in the domestic league (12.12)"
             }
@@ -19618,6 +19639,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (personal reasons) after DNP in Rounds 7-15 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:47+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (personal reasons) after DNP in Rounds 7-15 (coach's decision). Played in the domestic league (12.12)"
             }
           ]
         }
@@ -21627,7 +21655,7 @@
         },
         {
           "start": "2026-12-12",
-          "end": null,
+          "end": "2026-12-15",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -21641,6 +21669,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:47+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.12)"
             }
@@ -27141,6 +27176,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 11-16 (calf tear). DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:47+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (calf tear). DNP in the domestic league (12.12)"
             }
           ]
         }
@@ -28913,5 +28955,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T16:32:06"
+  "updatedAt": "2026-12-15T16:47:50"
 }
