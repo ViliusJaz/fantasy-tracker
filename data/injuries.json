@@ -2938,6 +2938,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T20:08+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -26192,7 +26199,7 @@
       "episodes": [
         {
           "start": "2026-11-06",
-          "end": null,
+          "end": "2026-12-15",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -26283,6 +26290,13 @@
               "date": "2026-12-15",
               "at": "2026-12-15T13:30+01:00",
               "status": "expected",
+              "return": "Round 17",
+              "comment": "Traveled with the team for Rounds 17-18 after DNP in Rounds 10-16 (hamstring injury). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T20:08+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "Traveled with the team for Rounds 17-18 after DNP in Rounds 10-16 (hamstring injury). Played in the domestic league (12.13)"
             }
@@ -29060,5 +29074,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T19:52:26"
+  "updatedAt": "2026-12-15T20:08:10"
 }
