@@ -24059,6 +24059,13 @@
               "status": "doubtful",
               "return": "Round 17",
               "comment": "DNP in Rounds 14-16 (hip/psoas muscle injury). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T13:46+01:00",
+              "status": "game-time",
+              "return": "Round 17",
+              "comment": "Travels with the team to Istanbul after DNP in Rounds 14-16 (hip/psoas muscle injury). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -28858,5 +28865,5 @@
       "club": "Crvena zvezda Meridianbet"
     }
   },
-  "updatedAt": "2026-12-15T13:30:00"
+  "updatedAt": "2026-12-15T13:46:41"
 }
