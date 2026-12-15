@@ -22243,7 +22243,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-15",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -22264,6 +22264,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (Eye injury). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:32+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Round 16 (Eye injury). DNP in the domestic league (12.13)"
             }
@@ -26602,6 +26609,13 @@
               "status": "out",
               "return": "Round 17",
               "comment": "Will remain sidelined until the end of December after suffering an ankle sprain in a domestic league game (11.08)."
+            },
+            {
+              "date": "2026-12-15",
+              "at": "2026-12-15T16:32+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Will remain sidelined in Round 17 after suffering an ankle sprain in a domestic league game (11.08); Could return in Round 18"
             }
           ]
         }
@@ -28899,5 +28913,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T14:02:21"
+  "updatedAt": "2026-12-15T16:32:06"
 }
