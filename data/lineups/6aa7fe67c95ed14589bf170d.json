@@ -10307,142 +10307,124 @@
       }
     },
     "16": {
-      "savedAt": "2026-12-15T16:47:50",
-      "locked": false,
+      "savedAt": "2026-12-15T18:11:09",
+      "locked": true,
       "teams": {
         "6aa804e109a9c51e40240da6": {
-          "formation": "2-2-1",
+          "formation": "2-1-2",
           "players": [
             {
-              "id": "66e6e4324589cab32aef6be9",
+              "id": "68c4084ba07be49331fea49b",
               "card": "c-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4324589cab32aef6c32",
-              "card": "c-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6a8f",
-              "card": "f-1",
               "slot": "starter",
               "captain": false
             },
             {
               "id": "66e6e4314589cab32aef6b6a",
-              "card": "f-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4324589cab32aef6b8d",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e42e4589cab32aef6863",
-              "card": "g-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e42f4589cab32aef6987",
-              "card": "g-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4304589cab32aef6a71",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "68c4082ba07be49331fea292",
-              "card": "b-1",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "68c40831a07be49331fea2ed",
-              "card": "b-2",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "68c40846a07be49331fea440",
-              "card": "b-3",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "68c4084ba07be49331fea49b",
-              "card": "b-4",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "69c26d8774f75a7efd625e8e",
-              "card": "b-5",
-              "slot": "bench",
-              "captain": false
-            }
-          ]
-        },
-        "6aafd54a349148cc9eff62ab": {
-          "formation": "2-2-1",
-          "players": [
-            {
-              "id": "66e6e4324589cab32aef6c37",
-              "card": "c-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "68c28d3960b106fdd18d3907",
               "card": "c-2",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4314589cab32aef6b2c",
+              "id": "66e6e4304589cab32aef6a71",
               "card": "f-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4324589cab32aef6b88",
-              "card": "f-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4324589cab32aef6bcb",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5ab0ef7f59c5945f78c",
+              "id": "66e6e4324589cab32aef6c32",
               "card": "g-1",
               "slot": "starter",
-              "captain": false
+              "captain": true
             },
             {
-              "id": "66e6e42e4589cab32aef67fb",
+              "id": "66e6e4324589cab32aef6be9",
               "card": "g-2",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4304589cab32aef6a1a",
-              "card": "g-3",
+              "id": "66e6e42f4589cab32aef6987",
+              "card": "b-1",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "68c40846a07be49331fea440",
+              "card": "b-2",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e4314589cab32aef6a8f",
+              "card": "b-3",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "69c26d8774f75a7efd625e8e",
+              "card": "b-4",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e42e4589cab32aef6863",
+              "card": "b-5",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e4324589cab32aef6b8d",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "68c4082ba07be49331fea292",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "68c40831a07be49331fea2ed",
+              "card": "i-3",
+              "slot": "inactive",
+              "captain": false
+            }
+          ]
+        },
+        "6aafd54a349148cc9eff62ab": {
+          "formation": "1-1-3",
+          "players": [
+            {
+              "id": "68c40842a07be49331fea3f6",
+              "card": "c-1",
               "slot": "starter",
               "captain": false
+            },
+            {
+              "id": "66e6e4324589cab32aef6c37",
+              "card": "f-1",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "694a658e876363a272686f8e",
+              "card": "g-1",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "66e6e4304589cab32aef6a1a",
+              "card": "g-2",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "64e4a5ab0ef7f59c5945f78c",
+              "card": "g-3",
+              "slot": "starter",
+              "captain": true
             },
             {
               "id": "68c4082ba07be49331fea28a",
@@ -10451,19 +10433,19 @@
               "captain": false
             },
             {
-              "id": "68c40842a07be49331fea3f6",
+              "id": "68c28d3960b106fdd18d3907",
               "card": "b-2",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "693abdc09703341eeb011ffb",
+              "id": "66e6e4314589cab32aef6b2c",
               "card": "b-3",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "694a658e876363a272686f8e",
+              "id": "66e6e4324589cab32aef6bcb",
               "card": "b-4",
               "slot": "bench",
               "captain": false
@@ -10473,6 +10455,24 @@
               "card": "b-5",
               "slot": "bench",
               "captain": false
+            },
+            {
+              "id": "693abdc09703341eeb011ffb",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e42e4589cab32aef67fb",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e4324589cab32aef6b88",
+              "card": "i-3",
+              "slot": "inactive",
+              "captain": false
             }
           ]
         },
@@ -10480,180 +10480,174 @@
           "formation": "2-2-1",
           "players": [
             {
-              "id": "66e6e4324589cab32aef6c28",
+              "id": "66e6e4314589cab32aef6b7e",
               "card": "c-1",
               "slot": "starter",
-              "captain": false
+              "captain": true
             },
             {
-              "id": "66e6e4324589cab32aef6c4b",
+              "id": "66e6e4324589cab32aef6c28",
               "card": "c-2",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e42e4589cab32aef6846",
+              "id": "68c40821a07be49331fea1ea",
               "card": "f-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6a9d",
-              "card": "f-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6b7e",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5a90ef7f59c5945f58e",
-              "card": "g-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "6513070c98a6be433053457e",
-              "card": "g-2",
               "slot": "starter",
               "captain": false
             },
             {
               "id": "66e342c6381ef32263702686",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4334589cab32aef6c7c",
-              "card": "b-1",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "68c40821a07be49331fea1ea",
-              "card": "b-2",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "68c4082ca07be49331fea2a7",
-              "card": "b-3",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "6a8c494f491e10f37dfb6886",
-              "card": "b-4",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "6a8c494f491e10f37dfb68bf",
-              "card": "b-5",
-              "slot": "bench",
-              "captain": false
-            }
-          ]
-        },
-        "6aa805859ce5c03ca18aa400": {
-          "formation": "2-2-1",
-          "players": [
-            {
-              "id": "67b5f08762b91771dff66ba8",
-              "card": "c-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "68c40810a07be49331fea0e0",
-              "card": "c-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4304589cab32aef6a4e",
-              "card": "f-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6ad1",
               "card": "f-2",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4314589cab32aef6b35",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5a60ef7f59c5945f33b",
+              "id": "66e6e4334589cab32aef6c7c",
               "card": "g-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "64e4a5a70ef7f59c5945f41c",
-              "card": "g-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e42f4589cab32aef697d",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "69070261ad21a0df4d1fea56",
+              "id": "66e6e4324589cab32aef6c4b",
               "card": "b-1",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "695bb2e6105e892154f7da37",
+              "id": "68c4082ca07be49331fea2a7",
               "card": "b-2",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c494c491e10f37dfb63c8",
+              "id": "66e6e4314589cab32aef6a9d",
               "card": "b-3",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6adb4ba4f0ec0d66ceaac1f2",
+              "id": "6a8c494f491e10f37dfb68bf",
               "card": "b-4",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6b043161bd2e7a4ffd371c33",
+              "id": "6a8c494f491e10f37dfb6886",
               "card": "b-5",
               "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "64e4a5a90ef7f59c5945f58e",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e42e4589cab32aef6846",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "6513070c98a6be433053457e",
+              "card": "i-3",
+              "slot": "inactive",
               "captain": false
             }
           ]
         },
-        "6aa834559ce5c03ca196e0da": {
-          "formation": "2-2-1",
+        "6aa805859ce5c03ca18aa400": {
+          "formation": "1-2-2",
           "players": [
             {
-              "id": "66e6e4314589cab32aef6adf",
+              "id": "695bb2e6105e892154f7da37",
               "card": "c-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4324589cab32aef6bee",
-              "card": "c-2",
+              "id": "6adb4ba4f0ec0d66ceaac1f2",
+              "card": "f-1",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "68c40810a07be49331fea0e0",
+              "card": "f-2",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "66e6e42f4589cab32aef697d",
+              "card": "g-1",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "66e6e4314589cab32aef6ad1",
+              "card": "g-2",
+              "slot": "starter",
+              "captain": true
+            },
+            {
+              "id": "67b5f08762b91771dff66ba8",
+              "card": "b-1",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "6b043161bd2e7a4ffd371c33",
+              "card": "b-2",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e4314589cab32aef6b35",
+              "card": "b-3",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e4304589cab32aef6a4e",
+              "card": "b-4",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "64e4a5a70ef7f59c5945f41c",
+              "card": "b-5",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "64e4a5a60ef7f59c5945f33b",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "6a8c494c491e10f37dfb63c8",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "69070261ad21a0df4d1fea56",
+              "card": "i-3",
+              "slot": "inactive",
+              "captain": false
+            }
+          ]
+        },
+        "6aa834559ce5c03ca196e0da": {
+          "formation": "1-3-1",
+          "players": [
+            {
+              "id": "679462c2ebbc1243b6c8da26",
+              "card": "c-1",
               "slot": "starter",
               "captain": false
             },
@@ -10664,55 +10658,43 @@
               "captain": false
             },
             {
-              "id": "66e6e42f4589cab32aef696b",
+              "id": "6a8c494c491e10f37dfb638b",
               "card": "f-2",
               "slot": "starter",
-              "captain": false
+              "captain": true
             },
             {
-              "id": "66e6e4314589cab32aef6aa2",
+              "id": "669b67ba69eb071c0f3b7ed7",
               "card": "f-3",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "651306f498a6be4330532056",
+              "id": "66e6e42f4589cab32aef696b",
               "card": "g-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "651306f498a6be43305321a7",
-              "card": "g-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "669b67ba69eb071c0f3b7ed7",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4324589cab32aef6c2d",
+              "id": "66e6e4314589cab32aef6aa2",
               "card": "b-1",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "679462c2ebbc1243b6c8da26",
+              "id": "651306f498a6be43305321a7",
               "card": "b-2",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "69c26d8874f75a7efd626925",
+              "id": "66e6e4314589cab32aef6adf",
               "card": "b-3",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c494c491e10f37dfb638b",
+              "id": "66e6e4324589cab32aef6bee",
               "card": "b-4",
               "slot": "bench",
               "captain": false
@@ -10722,23 +10704,35 @@
               "card": "b-5",
               "slot": "bench",
               "captain": false
+            },
+            {
+              "id": "651306f498a6be4330532056",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e4324589cab32aef6c2d",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "69c26d8874f75a7efd626925",
+              "card": "i-3",
+              "slot": "inactive",
+              "captain": false
             }
           ]
         },
         "6aa7fe67c95ed14589bf1710": {
-          "formation": "2-2-1",
+          "formation": "1-2-2",
           "players": [
             {
-              "id": "66e6e4324589cab32aef6b92",
+              "id": "689b55c72f216d09c5245319",
               "card": "c-1",
               "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "689b55c72f216d09c5245319",
-              "card": "c-2",
-              "slot": "starter",
-              "captain": false
+              "captain": true
             },
             {
               "id": "66e6e42f4589cab32aef6982",
@@ -10747,19 +10741,13 @@
               "captain": false
             },
             {
-              "id": "66e6e4314589cab32aef6a94",
+              "id": "6a8c494d491e10f37dfb65ba",
               "card": "f-2",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4314589cab32aef6ae9",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e342c6381ef3226370269d",
+              "id": "689b55cc2f216d09c52456fe",
               "card": "g-1",
               "slot": "starter",
               "captain": false
@@ -10771,13 +10759,7 @@
               "captain": false
             },
             {
-              "id": "66e6e42f4589cab32aef6900",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "689b55cc2f216d09c52456fe",
+              "id": "66e6e4324589cab32aef6b92",
               "card": "b-1",
               "slot": "bench",
               "captain": false
@@ -10789,187 +10771,205 @@
               "captain": false
             },
             {
-              "id": "6a8c494d491e10f37dfb6482",
+              "id": "66e6e4314589cab32aef6ae9",
               "card": "b-3",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c494d491e10f37dfb65ba",
+              "id": "66e342c6381ef3226370269d",
               "card": "b-4",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c4950491e10f37dfb6999",
+              "id": "6a8c494d491e10f37dfb6482",
               "card": "b-5",
               "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e42f4589cab32aef6900",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "6a8c4950491e10f37dfb6999",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e4314589cab32aef6a94",
+              "card": "i-3",
+              "slot": "inactive",
               "captain": false
             }
           ]
         },
         "6aa8161d9ce5c03ca18d692a": {
-          "formation": "2-2-1",
+          "formation": "1-2-2",
           "players": [
             {
-              "id": "66e6e4304589cab32aef69c3",
+              "id": "669b6a1069eb071c0f3bfef1",
               "card": "c-1",
               "slot": "starter",
-              "captain": false
+              "captain": true
             },
             {
-              "id": "66e6e4304589cab32aef6a2d",
-              "card": "c-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "669b6a1069eb071c0f3bfef1",
+              "id": "66e6e42f4589cab32aef69a3",
               "card": "f-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e42e4589cab32aef686c",
+              "id": "66e6e4304589cab32aef69c3",
               "card": "f-2",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e42f4589cab32aef69a3",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5a30ef7f59c5945f106",
+              "id": "66e6e4314589cab32aef6ab5",
               "card": "g-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "64e4a5a60ef7f59c5945f2cd",
+              "id": "66e6e42e4589cab32aef686c",
               "card": "g-2",
               "slot": "starter",
               "captain": false
             },
             {
               "id": "64e4a5a60ef7f59c5945f36d",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4304589cab32aef6a37",
               "card": "b-1",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6ab5",
-              "card": "b-2",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6b60",
-              "card": "b-3",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "67232efcf2df1c0f1c94e68b",
-              "card": "b-4",
               "slot": "bench",
               "captain": false
             },
             {
               "id": "68c40827a07be49331fea23b",
-              "card": "b-5",
-              "slot": "bench",
-              "captain": false
-            }
-          ]
-        },
-        "6ab000834c2b8500128411f8": {
-          "formation": "2-2-1",
-          "players": [
-            {
-              "id": "68c4080aa07be49331fea077",
-              "card": "c-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "68c40833a07be49331fea303",
-              "card": "c-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e42e4589cab32aef685e",
-              "card": "f-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4314589cab32aef6b3f",
-              "card": "f-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "66e6e4324589cab32aef6c1e",
-              "card": "f-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5a60ef7f59c5945f2c3",
-              "card": "g-1",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5a60ef7f59c5945f2d7",
-              "card": "g-2",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "64e4a5a70ef7f59c5945f3fe",
-              "card": "g-3",
-              "slot": "starter",
-              "captain": false
-            },
-            {
-              "id": "68ce62fa652e18d3d6694c5a",
-              "card": "b-1",
-              "slot": "bench",
-              "captain": false
-            },
-            {
-              "id": "6a8c494c491e10f37dfb6437",
               "card": "b-2",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c494e491e10f37dfb66fd",
+              "id": "64e4a5a60ef7f59c5945f2cd",
               "card": "b-3",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c494f491e10f37dfb684d",
+              "id": "64e4a5a30ef7f59c5945f106",
               "card": "b-4",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "6a8c494f491e10f37dfb68fc",
+              "id": "67232efcf2df1c0f1c94e68b",
               "card": "b-5",
               "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "66e6e4314589cab32aef6b60",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e4304589cab32aef6a37",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "66e6e4304589cab32aef6a2d",
+              "card": "i-3",
+              "slot": "inactive",
+              "captain": false
+            }
+          ]
+        },
+        "6ab000834c2b8500128411f8": {
+          "formation": "1-2-2",
+          "players": [
+            {
+              "id": "66e6e4324589cab32aef6c1e",
+              "card": "c-1",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "6a8c494f491e10f37dfb684d",
+              "card": "f-1",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "66e6e42e4589cab32aef685e",
+              "card": "f-2",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "68ce62fa652e18d3d6694c5a",
+              "card": "g-1",
+              "slot": "starter",
+              "captain": true
+            },
+            {
+              "id": "64e4a5a60ef7f59c5945f2c3",
+              "card": "g-2",
+              "slot": "starter",
+              "captain": false
+            },
+            {
+              "id": "66e6e4314589cab32aef6b3f",
+              "card": "b-1",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "6a8c494e491e10f37dfb66fd",
+              "card": "b-2",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "64e4a5a60ef7f59c5945f2d7",
+              "card": "b-3",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "64e4a5a70ef7f59c5945f3fe",
+              "card": "b-4",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "6a8c494c491e10f37dfb6437",
+              "card": "b-5",
+              "slot": "bench",
+              "captain": false
+            },
+            {
+              "id": "6a8c494f491e10f37dfb68fc",
+              "card": "i-1",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "68c4080aa07be49331fea077",
+              "card": "i-2",
+              "slot": "inactive",
+              "captain": false
+            },
+            {
+              "id": "68c40833a07be49331fea303",
+              "card": "i-3",
+              "slot": "inactive",
               "captain": false
             }
           ]
