@@ -15773,6 +15773,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 15-16 as he continues to recover from a left thigh injury. DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T12:22+01:00",
+              "status": "game-time",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 as he continues to recover from a left thigh injury. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -24613,6 +24620,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 15-16 (virus infection). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T12:22+01:00",
+              "status": "game-time",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (virus infection). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -29349,6 +29363,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T12:22+01:00",
+              "status": "game-time",
+              "return": "Round 17",
+              "comment": "Has an illness ahead of Round 17 after a DNP in Round 16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -29750,7 +29771,27 @@
       ],
       "name": "Ante Zizic",
       "club": "Besiktas Istanbul"
+    },
+    "38963": {
+      "episodes": [
+        {
+          "start": "2026-12-16",
+          "end": null,
+          "lastSeen": "2026-12-16",
+          "updates": [
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T12:22+01:00",
+              "status": "game-time",
+              "return": "Round 17",
+              "comment": "Illness"
+            }
+          ]
+        }
+      ],
+      "name": "Stefan Joksimovic",
+      "club": "Kosner Baskonia"
     }
   },
-  "updatedAt": "2026-12-16T10:28:13"
+  "updatedAt": "2026-12-16T12:22:10"
 }
