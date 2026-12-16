@@ -21811,6 +21811,20 @@
               "comment": "Included in 12-man roster after DNP in Round 8 (leg injury)"
             }
           ]
+        },
+        {
+          "start": "2026-12-16",
+          "end": null,
+          "lastSeen": "2026-12-16",
+          "updates": [
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T10:28+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Undisclosed injury"
+            }
+          ]
         }
       ],
       "name": "Lonnie Walker IV",
@@ -28000,6 +28014,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "DNP in Rounds 11-16 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T10:28+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -29649,6 +29670,13 @@
               "status": "uncertain",
               "return": "Round 17",
               "comment": "Suffered an injury in Round 15, not in 12-man roster in Round 16. DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T10:28+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Suffered an injury in Round 15, not in 12-man roster in Round 16. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -29702,7 +29730,27 @@
       ],
       "name": "McKinley Wright IV",
       "club": "Dubai Basketball"
+    },
+    "19793": {
+      "episodes": [
+        {
+          "start": "2026-12-16",
+          "end": null,
+          "lastSeen": "2026-12-16",
+          "updates": [
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T10:28+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Right ankle injury"
+            }
+          ]
+        }
+      ],
+      "name": "Ante Zizic",
+      "club": "Besiktas Istanbul"
     }
   },
-  "updatedAt": "2026-12-16T09:10:22"
+  "updatedAt": "2026-12-16T10:28:13"
 }
