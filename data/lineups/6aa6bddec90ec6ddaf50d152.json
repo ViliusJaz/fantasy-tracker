@@ -10141,7 +10141,7 @@
       }
     },
     "16": {
-      "savedAt": "2026-12-16T10:59:35",
+      "savedAt": "2026-12-16T11:31:20",
       "locked": true,
       "teams": {
         "6aad020218d3307fab854196": {
@@ -10652,7 +10652,7 @@
               "captain": true
             },
             {
-              "id": "66e6e4314589cab32aef6a8f",
+              "id": "6a8c494f491e10f37dfb684d",
               "card": "f-1",
               "slot": "starter",
               "captain": false
@@ -10664,7 +10664,7 @@
               "captain": false
             },
             {
-              "id": "68c4082ca07be49331fea2a7",
+              "id": "66e6e4314589cab32aef6b35",
               "card": "g-2",
               "slot": "starter",
               "captain": false
@@ -10676,19 +10676,19 @@
               "captain": false
             },
             {
-              "id": "6a8c494f491e10f37dfb684d",
+              "id": "66e6e4324589cab32aef6bee",
               "card": "b-1",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "66e6e4314589cab32aef6b35",
+              "id": "66e6e4314589cab32aef6a8f",
               "card": "b-2",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "66e6e4324589cab32aef6bee",
+              "id": "68c4082ca07be49331fea2a7",
               "card": "b-3",
               "slot": "bench",
               "captain": false
