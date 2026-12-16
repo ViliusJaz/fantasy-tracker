@@ -5,7 +5,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -380,7 +380,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -654,7 +654,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-29",
@@ -1035,7 +1035,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-24",
@@ -1069,7 +1069,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1559,7 +1559,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-20",
@@ -1614,7 +1614,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1792,7 +1792,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1888,7 +1888,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2342,7 +2342,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2846,7 +2846,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-13",
@@ -3178,7 +3178,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -3400,6 +3400,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "doubtful",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 2-16 (coach's decision). DNP in the domestic cup (12.12)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 2-16 (coach's decision). DNP in the domestic cup (12.12)"
             }
@@ -3976,7 +3983,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-25",
@@ -4142,7 +4149,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-25",
@@ -4203,7 +4210,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-22",
@@ -4407,7 +4414,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-29",
@@ -4594,7 +4601,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-06",
@@ -5035,7 +5042,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -5475,7 +5482,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-29",
@@ -6282,7 +6289,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-06",
@@ -6448,7 +6455,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-30",
@@ -6761,7 +6768,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-15",
@@ -6925,7 +6932,7 @@
         {
           "start": "2026-10-24",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-24",
@@ -7468,7 +7475,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-29",
@@ -7912,7 +7919,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -8407,7 +8414,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -8758,7 +8765,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9063,7 +9070,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9596,7 +9603,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -9609,6 +9616,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 15-16 (undisclosed). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 15-16 (undisclosed). DNP in the domestic league (12.13)"
             }
@@ -9704,7 +9718,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-16",
@@ -10033,7 +10047,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-28",
@@ -10113,7 +10127,7 @@
         },
         {
           "start": "2026-10-29",
-          "end": null,
+          "end": "2026-12-16",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -10176,6 +10190,13 @@
               "date": "2026-12-15",
               "at": "2026-12-15T09:28+01:00",
               "status": "out",
+              "return": "Round 17",
+              "comment": "In the final stages of recovery from complete rupture of the plantar fascia in left foot (10.30)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "In the final stages of recovery from complete rupture of the plantar fascia in left foot (10.30)"
             }
@@ -10664,7 +10685,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-25",
@@ -10974,7 +10995,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-12",
@@ -11534,7 +11555,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -11672,7 +11693,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-15",
@@ -12542,6 +12563,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-16",
+          "end": null,
+          "lastSeen": "2026-12-16",
+          "updates": [
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Not in 12-man roster in Round 17 (undisclosed)"
+            }
+          ]
         }
       ],
       "name": "Gabriele Procida",
@@ -12698,7 +12733,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-16",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -12712,6 +12747,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision). Played only 9s in the domestic cup (12.12)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision). Played only 9s in the domestic cup (12.12)"
             }
@@ -13800,7 +13842,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-24",
@@ -14120,7 +14162,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-14",
@@ -14343,7 +14385,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-13",
@@ -14433,6 +14475,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "doubtful",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 1-16 (coach's decision). Played in the domestic league (12.13)"
             }
@@ -14587,7 +14636,7 @@
         {
           "start": "2026-10-31",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-31",
@@ -14936,7 +14985,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-25",
@@ -15249,7 +15298,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-25",
@@ -15429,7 +15478,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-13",
@@ -15607,7 +15656,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-29",
@@ -15697,7 +15746,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-09-29",
@@ -16253,7 +16302,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-14",
@@ -16510,7 +16559,7 @@
         {
           "start": "2026-10-01",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-01",
@@ -16857,7 +16906,7 @@
         {
           "start": "2026-12-12",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-12",
@@ -16968,7 +17017,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -17245,7 +17294,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -17425,7 +17474,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-20",
@@ -18168,7 +18217,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-07",
@@ -18265,7 +18314,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-07",
@@ -18550,7 +18599,7 @@
         {
           "start": "2026-10-12",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-12",
@@ -18874,6 +18923,20 @@
               "comment": "Not included in 12-man roster in Round 9 (undisclosed). DNP in the domestic league (11.01-03)"
             }
           ]
+        },
+        {
+          "start": "2026-12-16",
+          "end": null,
+          "lastSeen": "2026-12-16",
+          "updates": [
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Not in 12-man roster in Round 17 (undisclosed)"
+            }
+          ]
         }
       ],
       "name": "Jared Rhoden",
@@ -18960,7 +19023,7 @@
         {
           "start": "2026-12-13",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-13",
@@ -19091,7 +19154,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-16",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -19105,6 +19168,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "Was registered in 12-man roster in Round 16 but DNP (coach's decision). DNP in the domestic cup (12.12)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "Was registered in 12-man roster in Round 16 but DNP (coach's decision). DNP in the domestic cup (12.12)"
             }
@@ -19238,6 +19308,20 @@
               "status": "ready",
               "return": "Round 13",
               "comment": "Included in 12-man roster after DNP in Round 12 (undisclosed)"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-16",
+          "end": null,
+          "lastSeen": "2026-12-16",
+          "updates": [
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "Not in 12-man roster in Round 17 (shoulder bruise)"
             }
           ]
         }
@@ -19659,7 +19743,7 @@
         {
           "start": "2026-11-15",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-15",
@@ -19986,7 +20070,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-22",
@@ -20270,7 +20354,7 @@
         {
           "start": "2026-10-27",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-27",
@@ -20555,7 +20639,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-14",
@@ -20741,7 +20825,7 @@
         {
           "start": "2026-10-14",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-14",
@@ -21082,7 +21166,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-19",
@@ -21151,6 +21235,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 13-16 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Round 13-16 (coach's decision). Played in the domestic league (12.13)"
             }
@@ -21408,7 +21499,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -21470,7 +21561,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -22267,7 +22358,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -22611,7 +22702,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-20",
@@ -23005,7 +23096,7 @@
         {
           "start": "2026-10-21",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-21",
@@ -23864,7 +23955,7 @@
         {
           "start": "2026-10-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-25",
@@ -24094,7 +24185,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -24163,7 +24254,7 @@
         {
           "start": "2026-11-23",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-23",
@@ -24455,7 +24546,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -24822,7 +24913,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -24869,7 +24960,7 @@
       "episodes": [
         {
           "start": "2026-10-29",
-          "end": null,
+          "end": "2026-12-16",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -25016,6 +25107,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 11-16 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Rounds 11-16 (coach's decision). Played in the domestic league (12.13)"
             }
@@ -25467,7 +25565,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-10-30",
@@ -25592,6 +25690,13 @@
               "date": "2026-12-14",
               "at": "2026-12-14T04:13+01:00",
               "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Rounds 10-16 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
               "return": "Round 17",
               "comment": "DNP in Rounds 10-16 (coach's decision). DNP in the domestic league (12.13)"
             }
@@ -25778,7 +25883,7 @@
         {
           "start": "2026-11-02",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-02",
@@ -26055,7 +26160,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-19",
@@ -26609,7 +26714,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-20",
@@ -26671,7 +26776,7 @@
         {
           "start": "2026-11-08",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-08",
@@ -27044,7 +27149,7 @@
         {
           "start": "2026-11-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-11",
@@ -27196,7 +27301,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-12",
@@ -27425,7 +27530,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-25",
@@ -27583,7 +27688,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-14",
@@ -27630,7 +27735,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-16",
@@ -27781,7 +27886,7 @@
         {
           "start": "2026-11-17",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-17",
@@ -28050,7 +28155,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28326,7 +28431,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28367,7 +28472,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28399,7 +28504,7 @@
         {
           "start": "2026-11-23",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-11-23",
@@ -28671,7 +28776,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28705,7 +28810,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28732,7 +28837,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28759,7 +28864,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28774,6 +28879,13 @@
               "status": "expected",
               "return": "Round 17",
               "comment": "DNP in Round 16 (new signing).Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "out",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (new signing).Played in the domestic league (12.13)"
             }
           ]
         }
@@ -28785,7 +28897,7 @@
       "episodes": [
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-16",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -28808,6 +28920,13 @@
               "status": "out",
               "return": "Round 17",
               "comment": "In the final stages of recovery after DNP in Round 15-16 (left big toe flexor injury). DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "ready",
+              "return": "Round 17",
+              "comment": "In the final stages of recovery after DNP in Round 15-16 (left big toe flexor injury). DNP in the domestic league (12.12)"
             }
           ]
         }
@@ -28819,7 +28938,7 @@
       "episodes": [
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-16",
           "lastSeen": "2026-12-15",
           "updates": [
             {
@@ -28833,6 +28952,13 @@
               "date": "2026-12-13",
               "at": "2026-12-13T05:25+01:00",
               "status": "expected",
+              "return": "Round 17",
+              "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-16",
+              "at": "2026-12-16T01:37+01:00",
+              "status": "ready",
               "return": "Round 17",
               "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.12)"
             }
@@ -28915,7 +29041,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -28935,7 +29061,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -29004,7 +29130,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-11",
@@ -29038,7 +29164,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-15",
@@ -29058,7 +29184,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-15",
+          "lastSeen": "2026-12-16",
           "updates": [
             {
               "date": "2026-12-15",
@@ -29074,5 +29200,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-15T20:08:10"
+  "updatedAt": "2026-12-16T01:37:09"
 }
