@@ -10141,7 +10141,7 @@
       }
     },
     "16": {
-      "savedAt": "2026-12-16T09:26:05",
+      "savedAt": "2026-12-16T10:43:52",
       "locked": true,
       "teams": {
         "6aad020218d3307fab854196": {
@@ -10587,7 +10587,7 @@
               "captain": true
             },
             {
-              "id": "67232efcf2df1c0f1c94e68b",
+              "id": "66e6e4324589cab32aef6b92",
               "card": "g-3",
               "slot": "starter",
               "captain": false
@@ -10617,7 +10617,7 @@
               "captain": false
             },
             {
-              "id": "66e6e4324589cab32aef6b92",
+              "id": "67232efcf2df1c0f1c94e68b",
               "card": "b-5",
               "slot": "bench",
               "captain": false
