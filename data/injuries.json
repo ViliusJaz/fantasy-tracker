@@ -24723,10 +24723,24 @@
               "comment": "Has been registered to EuroLeague roster (new signing)"
             }
           ]
+        },
+        {
+          "start": "2026-12-17",
+          "end": null,
+          "lastSeen": "2026-12-17",
+          "updates": [
+            {
+              "date": "2026-12-17",
+              "at": "2026-12-17T14:55+02:00",
+              "status": "uncertain",
+              "return": "Round 17",
+              "comment": "DNP in Round 17 (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Robert Franks",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "38133": {
       "episodes": [
@@ -25815,6 +25829,13 @@
               "date": "2026-12-17",
               "at": "2026-12-17T12:11+02:00",
               "status": "doubtful",
+              "return": "Round 18",
+              "comment": "Returned to Israel after DNP in Rounds 16-17 due to conflict with Itoudis, per Israeli media."
+            },
+            {
+              "date": "2026-12-17",
+              "at": "2026-12-17T14:55+02:00",
+              "status": "out",
               "return": "Round 18",
               "comment": "Returned to Israel after DNP in Rounds 16-17 due to conflict with Itoudis, per Israeli media."
             }
@@ -27856,10 +27877,24 @@
               "comment": "Included in 12-man roster after DNP in Round 11 (tendonitis)"
             }
           ]
+        },
+        {
+          "start": "2026-12-17",
+          "end": null,
+          "lastSeen": "2026-12-17",
+          "updates": [
+            {
+              "date": "2026-12-17",
+              "at": "2026-12-17T14:55+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Set to miss Round 18 due to illness (tested positive for COVID-19)"
+            }
+          ]
         }
       ],
       "name": "Kostas Papanikolaou",
-      "club": "Olympiacos Piraeus"
+      "club": "Olympiacos"
     },
     "6504": {
       "episodes": [
@@ -30426,6 +30461,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "New signing (12.15)"
+            },
+            {
+              "date": "2026-12-17",
+              "at": "2026-12-17T14:55+02:00",
+              "status": "expected",
+              "return": "Round 18",
+              "comment": "New signing (12.15)"
             }
           ]
         }
@@ -30434,5 +30476,5 @@
       "club": "Olympiacos"
     }
   },
-  "updatedAt": "2026-12-17T12:11:35"
+  "updatedAt": "2026-12-17T14:55:20"
 }
