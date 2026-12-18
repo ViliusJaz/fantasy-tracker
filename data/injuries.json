@@ -7409,6 +7409,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision)"
             }
           ]
         }
@@ -7959,6 +7966,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision)"
             }
           ]
         }
@@ -9367,6 +9381,13 @@
               "status": "expected",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-17 (coach's decision), travels with the team"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision) and traveling with the team"
             }
           ]
         }
@@ -16741,6 +16762,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 2-17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 2-17 (coach's decision)"
             }
           ]
         }
@@ -21277,7 +21305,7 @@
         },
         {
           "start": "2026-10-27",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -21440,6 +21468,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 8-17 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster after DNP in Rounds 8-17 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -21599,6 +21634,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Round 17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Round 17 (coach's decision)"
             }
           ]
         }
@@ -25041,7 +25083,7 @@
         },
         {
           "start": "2026-12-17",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -25057,6 +25099,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster after DNP in Round 17 (coach's decision)"
             }
           ]
         }
@@ -25093,10 +25142,24 @@
               "comment": "New signing. Played in the domestic league (10.24)"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Antonio Reeves",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "36114": {
       "episodes": [
@@ -30719,7 +30782,7 @@
         },
         {
           "start": "2026-12-18",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -30728,6 +30791,13 @@
               "status": "expected",
               "return": "Round 18",
               "comment": "Expected to return after DNP in Rounds 16-17 (biceps muscle spasms)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster after DNP in Rounds 16-17 (biceps muscle spasms)"
             }
           ]
         }
@@ -30956,7 +31026,7 @@
       "episodes": [
         {
           "start": "2026-12-17",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -30972,6 +31042,13 @@
               "status": "expected",
               "return": "Round 18",
               "comment": "New signing (12.15)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster as a new signing (12.15)"
             }
           ]
         }
@@ -31045,7 +31122,32 @@
       ],
       "name": "Dwayne Bacon",
       "club": "Dubai Basketball"
+    },
+    "37474": {
+      "episodes": [],
+      "name": "Arijan Lakic",
+      "club": "Partizan Mozzart Bet"
+    },
+    "19692": {
+      "episodes": [
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T20:20+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (coach's decision)"
+            }
+          ]
+        }
+      ],
+      "name": "Nikola Tanaskovic",
+      "club": "Partizan Mozzart Bet"
     }
   },
-  "updatedAt": "2026-12-18T19:42:37"
+  "updatedAt": "2026-12-18T20:20:17"
 }
