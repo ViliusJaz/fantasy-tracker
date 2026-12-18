@@ -5,7 +5,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -387,7 +387,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -815,7 +815,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -1077,7 +1077,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-24",
@@ -1125,7 +1125,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1622,7 +1622,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-20",
@@ -1684,7 +1684,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1869,7 +1869,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1972,7 +1972,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2433,7 +2433,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2495,6 +2495,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Out indefinitely, as he continues rehab after Achilles injury."
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Out indefinitely, as he continues rehab after Achilles injury."
             }
           ]
@@ -2944,7 +2951,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-13",
@@ -3050,6 +3057,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Round 17 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -3273,6 +3287,20 @@
               "comment": "Included in 12-man roster and set to make his Maccabi debut"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (undisclosed)"
+            }
+          ]
         }
       ],
       "name": "Kamar Baldwin",
@@ -3283,7 +3311,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -4268,7 +4296,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-25",
@@ -4336,7 +4364,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-22",
@@ -4547,7 +4575,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-29",
@@ -4631,6 +4659,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -4741,7 +4776,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-06",
@@ -4846,6 +4881,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision)"
             }
           ]
@@ -5189,7 +5231,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -5272,6 +5314,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.12)"
             }
           ]
@@ -5636,7 +5685,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-29",
@@ -5720,6 +5769,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -6022,7 +6078,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -6098,6 +6154,20 @@
               "status": "ready",
               "return": "Round 11",
               "comment": "Expected to make his season debut after DNP in Rounds 1-10 (adductor muscle injury)"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Injured in Round 17 (calf injury). Out for a month (as of Dec. 17)"
             }
           ]
         }
@@ -6464,7 +6534,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-06",
@@ -6591,6 +6661,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 10-17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 10-18 (coach's decision)"
             }
           ]
         }
@@ -6644,7 +6721,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-30",
@@ -6714,6 +6791,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -6964,7 +7048,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-15",
@@ -6986,6 +7070,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (coach's decision)"
             }
           ]
         }
@@ -7142,7 +7233,7 @@
         {
           "start": "2026-10-24",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-24",
@@ -7699,7 +7790,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-29",
@@ -8157,7 +8248,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -8595,10 +8686,24 @@
               "comment": "Cleared to play (Fractured fourth metacarpal in his left hand)"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Lower back muscle spasm"
+            }
+          ]
         }
       ],
       "name": "Nigel Hayes-Davis",
-      "club": "Panathinaikos AKTOR Athens"
+      "club": "Panathinaikos"
     },
     "19143": {
       "episodes": [
@@ -8666,7 +8771,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9024,7 +9129,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9248,6 +9353,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "expected",
+              "return": "Round 18",
+              "comment": "DNP in Rounds 1-17 (coach's decision), travels with the team"
             }
           ]
         }
@@ -9343,7 +9455,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9883,7 +9995,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -10005,7 +10117,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-16",
@@ -10341,7 +10453,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-28",
@@ -11310,7 +11422,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-12",
@@ -11402,6 +11514,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 11-17 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 11-18 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -11877,7 +11996,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -11927,6 +12046,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Didn't travel with the team for Rounds 17-18 after DNP in Rounds 15-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 15-18 (coach's decision)"
             }
           ]
         }
@@ -12021,7 +12147,7 @@
         },
         {
           "start": "2026-12-15",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-17",
           "updates": [
             {
@@ -12044,6 +12170,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -12363,7 +12496,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-17",
           "updates": [
             {
@@ -12386,6 +12519,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "Played in Round 17 after DNP in Rounds 8-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -12937,7 +13077,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-17",
           "updates": [
             {
@@ -12951,6 +13091,13 @@
               "date": "2026-12-16",
               "at": "2026-12-16T09:10+01:00",
               "status": "uncertain",
+              "return": "Round 18",
+              "comment": "Not in 12-man roster in Round 17 (undisclosed)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "ready",
               "return": "Round 18",
               "comment": "Not in 12-man roster in Round 17 (undisclosed)"
             }
@@ -13377,7 +13524,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -13670,7 +13817,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -14004,7 +14151,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-17",
           "updates": [
             {
@@ -14013,6 +14160,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-17 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -14283,7 +14437,7 @@
         {
           "start": "2026-11-24",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-24",
@@ -14326,6 +14480,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 14-17 (coach's decision).Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 14-18 (coach's decision). Played in the domestic league (12.12)"
             }
           ]
         }
@@ -14610,7 +14771,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-14",
@@ -14637,6 +14798,13 @@
               "date": "2026-12-17",
               "at": "2026-12-17T12:11+02:00",
               "status": "uncertain",
+              "return": "Round 18",
+              "comment": "DNP in Round 17 (foot)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
               "return": "Round 18",
               "comment": "DNP in Round 17 (foot)"
             }
@@ -14847,7 +15015,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-13",
@@ -15105,7 +15273,7 @@
         {
           "start": "2026-10-31",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-31",
@@ -15461,7 +15629,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-25",
@@ -15795,7 +15963,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-25",
@@ -15989,7 +16157,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-13",
@@ -16114,7 +16282,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -16195,7 +16363,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-29",
@@ -16292,7 +16460,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-09-29",
@@ -16862,7 +17030,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-14",
@@ -16877,6 +17045,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Expected to leave Maccabi, won't travel with the team."
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "doubtful",
+              "return": "Round 19",
+              "comment": "Expected to leave Maccabi"
             }
           ]
         }
@@ -17126,7 +17301,7 @@
         {
           "start": "2026-10-01",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-01",
@@ -17473,7 +17648,7 @@
         {
           "start": "2026-12-12",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-12",
@@ -17591,7 +17766,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -17875,7 +18050,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -17904,6 +18079,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 16-17 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 16-18 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -18062,7 +18244,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-20",
@@ -18812,7 +18994,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-07",
@@ -18916,7 +19098,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-07",
@@ -19208,7 +19390,7 @@
         {
           "start": "2026-10-12",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-12",
@@ -19447,6 +19629,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 17 (hamstring injury)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (calf injury)"
             }
           ]
         }
@@ -19550,7 +19739,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -19660,7 +19849,7 @@
         {
           "start": "2026-12-13",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-13",
@@ -19958,7 +20147,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -20394,7 +20583,7 @@
         {
           "start": "2026-11-15",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-15",
@@ -20479,6 +20668,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 7-17 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.12)"
             }
           ]
         }
@@ -20728,7 +20924,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-22",
@@ -20763,6 +20959,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months"
             }
           ]
@@ -21019,7 +21222,7 @@
         {
           "start": "2026-10-27",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-27",
@@ -21311,7 +21514,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-14",
@@ -21511,7 +21714,7 @@
         {
           "start": "2026-10-14",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-14",
@@ -21866,7 +22069,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-19",
@@ -22165,7 +22368,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -22227,7 +22430,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -22263,6 +22466,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 15-17 (undisclosed)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 15-18 (knee)"
             }
           ]
         }
@@ -22303,7 +22513,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -22339,6 +22549,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 15-17 (traveled to US)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 15-18 (traveled to US, then faced administrative issue)"
             }
           ]
         }
@@ -22629,7 +22846,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -22651,6 +22868,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "Played in Round 17 after DNP in Round 16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
             }
           ]
         }
@@ -23142,7 +23366,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -23493,7 +23717,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-20",
@@ -23570,6 +23794,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
             }
           ]
@@ -23894,7 +24125,7 @@
         {
           "start": "2026-10-21",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-21",
@@ -24727,13 +24958,20 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
               "at": "2026-12-17T14:55+02:00",
               "status": "uncertain",
               "return": "Round 17",
+              "comment": "DNP in Round 17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 18",
               "comment": "DNP in Round 17 (coach's decision)"
             }
           ]
@@ -24781,7 +25019,7 @@
         {
           "start": "2026-10-25",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-25",
@@ -24928,6 +25166,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Set to miss several months after undergoing foot surgery (12.03)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Set to miss several months after undergoing foot surgery (12.03)"
             }
           ]
@@ -25400,7 +25645,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -25781,7 +26026,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -25838,6 +26083,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Returned to Israel after DNP in Rounds 16-17 due to conflict with Itoudis, per Israeli media."
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media."
             }
           ]
         }
@@ -26275,7 +26527,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -26468,7 +26720,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-10-30",
@@ -26609,6 +26861,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 10-17 (coach's decision). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 10-18 (coach's decision). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -26793,7 +27052,7 @@
         {
           "start": "2026-11-02",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-02",
@@ -27077,7 +27336,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-19",
@@ -27148,6 +27407,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 13-17 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "DNP in Rounds 13-17 (coach's decision). Played in the domestic league (12.13). Currently has a groin issue"
             }
           ]
         }
@@ -27638,7 +27904,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-20",
@@ -27707,7 +27973,7 @@
         {
           "start": "2026-11-08",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-08",
@@ -27881,7 +28147,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -28101,7 +28367,7 @@
         {
           "start": "2026-11-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-11",
@@ -28171,6 +28437,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21"
             }
           ]
@@ -28260,7 +28533,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-12",
@@ -28359,6 +28632,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 11-17 (calf tear). DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.12)"
             }
           ]
         }
@@ -28496,7 +28776,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-25",
@@ -28668,7 +28948,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-14",
@@ -28682,6 +28962,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Out indefinitely with foot injury"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Out indefinitely with foot injury"
             }
           ]
@@ -28722,7 +29009,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-16",
@@ -28785,6 +29072,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21"
             }
           ]
@@ -28880,7 +29174,7 @@
         {
           "start": "2026-11-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-17",
@@ -28943,6 +29237,13 @@
               "at": "2026-12-17T12:11+02:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Suffered a severe left ankle sprain during the domestic league game, expected to be sidelined for several weeks (12.07)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
               "comment": "Suffered a severe left ankle sprain during the domestic league game, expected to be sidelined for several weeks (12.07)"
             }
           ]
@@ -29163,7 +29464,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -29206,6 +29507,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Didn't travel with the team for Rounds 17-18 (minor rib injury)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (minor rib injury)"
             }
           ]
         }
@@ -29446,7 +29754,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -29533,7 +29841,7 @@
         {
           "start": "2026-11-23",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-11-23",
@@ -29663,7 +29971,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -29826,7 +30134,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -29895,7 +30203,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -29922,7 +30230,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -29963,7 +30271,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -30069,6 +30377,20 @@
               "comment": "DNP in Round 16 (coach's decision). Played in the domestic league (12.12)"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Sprained right ankle"
+            }
+          ]
         }
       ],
       "name": "Timothe Luwawu-Cabarrot",
@@ -30147,7 +30469,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -30180,7 +30502,7 @@
       "episodes": [
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-17",
           "updates": [
             {
@@ -30245,6 +30567,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 16-17 (biceps muscle spasms)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "DNP in Rounds 16-17 (biceps muscle spasms)"
             }
           ]
         }
@@ -30257,7 +30586,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-11",
@@ -30305,7 +30634,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-15",
@@ -30332,7 +30661,7 @@
         {
           "start": "2026-12-15",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-15",
@@ -30347,6 +30676,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Didn't travel with the team for Rounds 17-18 (minor knee injury)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (minor knee injury)"
             }
           ]
         }
@@ -30359,7 +30695,7 @@
         {
           "start": "2026-12-16",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-16",
@@ -30413,7 +30749,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -30433,7 +30769,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -30453,7 +30789,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2026-12-17",
+          "lastSeen": "2026-12-18",
           "updates": [
             {
               "date": "2026-12-17",
@@ -30474,7 +30810,47 @@
       ],
       "name": "Shaquielle McKissic",
       "club": "Olympiacos"
+    },
+    "19142": {
+      "episodes": [
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (undisclosed)"
+            }
+          ]
+        }
+      ],
+      "name": "Wade Baldwin IV",
+      "club": "Fenerbahce Beko Istanbul"
+    },
+    "21280": {
+      "episodes": [
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T10:48+02:00",
+              "status": "doubtful",
+              "return": "Round 18",
+              "comment": "Did not travel to Munich with the team due to a personal matter, though there is still a chance he could fly in on game day"
+            }
+          ]
+        }
+      ],
+      "name": "Sylvain Francisco",
+      "club": "Panathinaikos"
     }
   },
-  "updatedAt": "2026-12-17T14:55:20"
+  "updatedAt": "2026-12-18T10:48:47"
 }
