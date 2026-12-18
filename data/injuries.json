@@ -10509,6 +10509,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Out indefinitely with a torn ACL"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T11:04+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Out indefinitely with a torn ACL"
             }
           ]
         }
@@ -14807,6 +14814,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "DNP in Round 17 (foot)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T11:04+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (foot)"
             }
           ]
         }
@@ -19085,6 +19099,13 @@
               "at": "2026-12-16T09:10+01:00",
               "status": "out",
               "return": "Round 18",
+              "comment": "Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March."
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T11:04+02:00",
+              "status": "out",
+              "return": "Round 19",
               "comment": "Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March."
             }
           ]
@@ -30389,6 +30410,13 @@
               "status": "out",
               "return": "Round 18",
               "comment": "Sprained right ankle"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T11:04+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (sprained right ankle)"
             }
           ]
         }
@@ -30850,7 +30878,27 @@
       ],
       "name": "Sylvain Francisco",
       "club": "Panathinaikos"
+    },
+    "21574": {
+      "episodes": [
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T11:04+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "Injured in Round 18"
+            }
+          ]
+        }
+      ],
+      "name": "Dwayne Bacon",
+      "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-18T10:48:47"
+  "updatedAt": "2026-12-18T11:04:34"
 }
