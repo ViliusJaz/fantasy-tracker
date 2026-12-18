@@ -13837,7 +13837,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -13858,6 +13858,13 @@
               "date": "2026-12-17",
               "at": "2026-12-17T12:11+02:00",
               "status": "expected",
+              "return": "Round 18",
+              "comment": "Played 1 minute in Round 17 after DNP in Rounds 1-16 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T19:42+02:00",
+              "status": "ready",
               "return": "Round 18",
               "comment": "Played 1 minute in Round 17 after DNP in Rounds 1-16 (coach's decision)"
             }
@@ -15700,6 +15707,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 12-17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T19:42+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 12-17 (coach's decision)"
             }
           ]
         }
@@ -16027,6 +16041,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 2-17 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T19:42+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 2-17 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -30070,6 +30091,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "Suffered a left thigh injury in Round 17"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T19:42+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Suffered a left hamstring injury in Round 17, will miss several weeks as of Dec. 18"
             }
           ]
         }
@@ -30300,7 +30328,7 @@
         },
         {
           "start": "2026-12-17",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -30316,6 +30344,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "Was included in 12-man roster in Rounds 15-17 but DNP (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T19:42+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster for Round 18 after DNP in Rounds 15-17 despite being included in roster (coach's decision)"
             }
           ]
         }
@@ -30968,7 +31003,7 @@
       "episodes": [
         {
           "start": "2026-12-18",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -30977,6 +31012,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "Did not travel to Munich with the team due to a personal matter, though there is still a chance he could fly in on game day"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T19:42+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Did not travel to Munich with the team on Thursday due to a personal matter, but flew to Germany on game day (Friday)"
             }
           ]
         }
@@ -31005,5 +31047,5 @@
       "club": "Dubai Basketball"
     }
   },
-  "updatedAt": "2026-12-18T11:42:23"
+  "updatedAt": "2026-12-18T19:42:37"
 }
