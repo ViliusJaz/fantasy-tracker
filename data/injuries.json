@@ -4196,6 +4196,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Abdu Kone",
@@ -10073,6 +10087,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Rounds 15-17 (undisclosed). DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 15-17 (undisclosed). DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -19873,6 +19894,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 17 (undisclosed)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Round 17 (undisclosed)"
             }
           ]
         }
@@ -23177,6 +23205,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "T.J. Warren",
@@ -25877,6 +25919,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "Suffered a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Suffered a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13)"
             }
           ]
         }
@@ -26745,6 +26794,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "Not included in 12-man roster in Round 17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Round 17 (coach's decision)"
             }
           ]
         }
@@ -28182,7 +28238,7 @@
       "episodes": [
         {
           "start": "2026-11-08",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -28282,6 +28338,13 @@
               "status": "questionable",
               "return": "Round 18",
               "comment": "Will remain sidelined in Round 17 after suffering an ankle sprain in a domestic league game (11.08); Could return in Round 18"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster after suffering an ankle sprain in a domestic league game (11.08)"
             }
           ]
         }
@@ -28920,10 +28983,24 @@
               "comment": "Only included in 12-man roster for Round 11 (back discomfort). Played in the domestic league (11.15)"
             }
           ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (coach's decision)"
+            }
+          ]
         }
       ],
       "name": "Agustin Ubal",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "15914": {
       "episodes": [
@@ -30529,7 +30606,7 @@
       "episodes": [
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -30559,6 +30636,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 16-17 (new signing).Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster after DNP in Round 16-17 (new signing).Played in the domestic league (12.13)"
             }
           ]
         }
@@ -31056,7 +31140,7 @@
       "episodes": [
         {
           "start": "2026-12-17",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -31065,6 +31149,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "New signing (12.15)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:37+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster as new signing (12.15)"
             }
           ]
         }
@@ -31239,5 +31330,5 @@
       "club": "Crvena zvezda Meridianbet"
     }
   },
-  "updatedAt": "2026-12-18T21:22:04"
+  "updatedAt": "2026-12-18T21:37:46"
 }
