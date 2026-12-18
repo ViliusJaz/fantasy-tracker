@@ -821,7 +821,7 @@
         },
         {
           "start": "2026-12-17",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -835,6 +835,13 @@
               "date": "2026-12-17",
               "at": "2026-12-17T12:11+02:00",
               "status": "uncertain",
+              "return": "Round 18",
+              "comment": "DNP in Rounds 1-17 (coach's decision)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "ready",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-17 (coach's decision)"
             }
@@ -1083,7 +1090,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -1120,6 +1127,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "Included in 12-man roster in Round 17, but DNP, after DNP in Round 16 (coach's decision) following playing 6 minutes in Round 15 and DNP in Round 14."
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "ready",
+              "return": "Round 18",
+              "comment": "Included in 12-man roster in Round 18 after DNP in Round 16-17 (coach's decision), was registered in Round 17, but DNP"
             }
           ]
         }
@@ -1338,7 +1352,7 @@
         }
       ],
       "name": "Andrej Bjelic",
-      "club": "Crvena Zvezda Meridianbet Belgrade"
+      "club": "Crvena zvezda Meridianbet"
     },
     "21890": {
       "episodes": [
@@ -3554,6 +3568,13 @@
               "date": "2026-12-16",
               "at": "2026-12-16T09:10+01:00",
               "status": "doubtful",
+              "return": "Round 18",
+              "comment": "DNP in Rounds 2-17 (coach's decision). DNP in the domestic cup (12.12)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
               "return": "Round 18",
               "comment": "DNP in Rounds 2-17 (coach's decision). DNP in the domestic cup (12.12)"
             }
@@ -15177,6 +15198,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "DNP in Rounds 1-17 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-17 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -20230,7 +20258,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-18",
           "lastSeen": "2026-12-18",
           "updates": [
             {
@@ -20244,6 +20272,13 @@
               "date": "2026-12-16",
               "at": "2026-12-16T09:10+01:00",
               "status": "uncertain",
+              "return": "Round 18",
+              "comment": "DNP in Round 17 (shoulder bruise)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "ready",
               "return": "Round 18",
               "comment": "DNP in Round 17 (shoulder bruise)"
             }
@@ -22259,6 +22294,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 13-17 (coach's decision). Played in the domestic league (12.13)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Round 13-17 (coach's decision). Played in the domestic league (12.13)"
             }
           ]
         }
@@ -22328,6 +22370,20 @@
               "status": "ready",
               "return": "Round 12",
               "comment": "Ruled out for Round 11 (undisclosed). Played in the domestic league (11.15)"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (coach's decision)"
             }
           ]
         }
@@ -29944,6 +30000,13 @@
               "status": "doubtful",
               "return": "Round 18",
               "comment": "Out for seven days (12.10), confirmed by official team announcement (hamstring strain)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after being out due to a hamstring strain and amid departure reports"
             }
           ]
         }
@@ -30880,6 +30943,13 @@
               "status": "uncertain",
               "return": "Round 18",
               "comment": "DNP in Round 17 (undisclosed issue)"
+            },
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster after DNP in Round 17 (undisclosed issue)"
             }
           ]
         }
@@ -31147,7 +31217,27 @@
       ],
       "name": "Nikola Tanaskovic",
       "club": "Partizan Mozzart Bet"
+    },
+    "23675": {
+      "episodes": [
+        {
+          "start": "2026-12-18",
+          "end": null,
+          "lastSeen": "2026-12-18",
+          "updates": [
+            {
+              "date": "2026-12-18",
+              "at": "2026-12-18T21:22+02:00",
+              "status": "out",
+              "return": "Round 18",
+              "comment": "Not included in 12-man roster (undisclosed), according to Serbian media"
+            }
+          ]
+        }
+      ],
+      "name": "Jordan Nwora",
+      "club": "Crvena zvezda Meridianbet"
     }
   },
-  "updatedAt": "2026-12-18T20:20:17"
+  "updatedAt": "2026-12-18T21:22:04"
 }
