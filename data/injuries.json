@@ -31349,7 +31349,27 @@
       ],
       "name": "Jordan Nwora",
       "club": "Crvena zvezda Meridianbet"
+    },
+    "21590": {
+      "episodes": [
+        {
+          "start": "2026-12-19",
+          "end": null,
+          "lastSeen": "2026-12-19",
+          "updates": [
+            {
+              "date": "2026-12-19",
+              "at": "2026-12-19T20:32+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "Suffering from left knee bone edema after early exit vs. Bayern, no clear timetable for return"
+            }
+          ]
+        }
+      ],
+      "name": "Guerschon Yabusele",
+      "club": "Panathinaikos"
     }
   },
-  "updatedAt": "2026-12-19T10:32:02"
+  "updatedAt": "2026-12-19T20:32:52"
 }
