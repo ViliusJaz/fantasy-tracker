@@ -1,0 +1,194 @@
+{
+ "version": 1,
+ "status": "healthy",
+ "lastAttempt": "2026-12-19T10:33:14+02:00",
+ "lastSuccessfulUpdate": "2026-12-19T10:33:14+02:00",
+ "buildDurationSeconds": 81.8,
+ "basketnewsRequests": 111,
+ "failedRequests": 0,
+ "playersProcessed": 339,
+ "pagesGenerated": 2450,
+ "validationWarnings": 0,
+ "validationErrors": 0,
+ "sourceStatus": {
+  "basketnews": "ok",
+  "injuries": "ok",
+  "advancedStats": "ok",
+  "euroleague": "ok"
+ },
+ "lastSuccess": {
+  "at": "2026-12-19T10:33:14+02:00",
+  "startedAt": "2026-12-19T10:31:52+02:00",
+  "status": "healthy",
+  "device": "mac",
+  "version": "bf817ab1e6",
+  "durationSeconds": 81.8,
+  "requests": {
+   "basketnews": {
+    "requests": 111,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 1341947
+   },
+   "advanced-stats": {
+    "requests": 5,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 479964
+   },
+   "injury-report": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 104983
+   },
+   "rosters": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 116599
+   },
+   "euroleague": {
+    "requests": 6,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 81996
+   },
+   "wikidata": {
+    "requests": 22,
+    "retries": 4,
+    "failures": 0,
+    "bytes": 1452
+   },
+   "basketnews-web": {
+    "requests": 6,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 4391286
+   }
+  },
+  "pages": 2450,
+  "failedPages": 0,
+  "validation": {
+   "warnings": 0,
+   "errors": 0,
+   "fatal": 0,
+   "issues": []
+  },
+  "sourceStatus": {
+   "basketnews": "ok",
+   "injuries": "ok",
+   "advancedStats": "ok",
+   "euroleague": "ok"
+  },
+  "metrics": {
+   "pages": 2450,
+   "leagues": {
+    "6aa7fe67c95ed14589bf170d": {
+     "id": "6aa7fe67c95ed14589bf170d",
+     "title": "HLA 1 Divizionas",
+     "seasonYear": 2026,
+     "currentRound": 18,
+     "shownRound": 17,
+     "teams": 8,
+     "pointsTotal": 22446.25,
+     "players": 339,
+     "playersWithGames": 314
+    },
+    "6aa6bddec90ec6ddaf50d152": {
+     "id": "6aa6bddec90ec6ddaf50d152",
+     "title": "Mūsų Lyga 26-27",
+     "seasonYear": 2026,
+     "currentRound": 18,
+     "shownRound": 17,
+     "teams": 8,
+     "pointsTotal": 22914.0,
+     "players": 339,
+     "playersWithGames": 314
+    }
+   }
+  }
+ },
+ "lastFailure": {
+  "at": "2026-12-16T10:12:55+01:00",
+  "startedAt": "2026-12-16T10:12:47+01:00",
+  "status": "failed",
+  "device": "mac",
+  "version": "829944eb72",
+  "durationSeconds": 8.0,
+  "requests": {
+   "basketnews": {
+    "requests": 42,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 334485
+   },
+   "advanced-stats": {
+    "requests": 2,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 235304
+   },
+   "injury-report": {
+    "requests": 1,
+    "retries": 0,
+    "failures": 0,
+    "bytes": 103198
+   }
+  },
+  "pages": 0,
+  "failedPages": 0,
+  "validation": {
+   "warnings": 1,
+   "errors": 0,
+   "fatal": 1,
+   "issues": [
+    {
+     "level": "warning",
+     "source": "league Mūsų Lyga 26-27",
+     "code": "points",
+     "message": "a team scored more this round than in the whole season"
+    },
+    {
+     "level": "fatal",
+     "source": "league Mūsų Lyga 26-27",
+     "code": "points-dropped",
+     "message": "league points total fell from 21170 to 18355 since the last good build"
+    }
+   ]
+  },
+  "sourceStatus": {
+   "basketnews": "ok",
+   "injuries": "ok",
+   "advancedStats": "ok",
+   "euroleague": "unused"
+  },
+  "metrics": {
+   "pages": 0,
+   "leagues": {
+    "6aa7fe67c95ed14589bf170d": {
+     "id": "6aa7fe67c95ed14589bf170d",
+     "title": "HLA 1 Divizionas",
+     "seasonYear": 2026,
+     "currentRound": 16,
+     "shownRound": 16,
+     "teams": 8,
+     "pointsTotal": 20898.0,
+     "players": 338,
+     "playersWithGames": 311
+    },
+    "6aa6bddec90ec6ddaf50d152": {
+     "id": "6aa6bddec90ec6ddaf50d152",
+     "title": "Mūsų Lyga 26-27",
+     "seasonYear": 2026,
+     "currentRound": 16,
+     "shownRound": 16,
+     "teams": 8,
+     "pointsTotal": 18355.25,
+     "players": 338,
+     "playersWithGames": 311
+    }
+   }
+  }
+ }
+}
