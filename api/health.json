@@ -1,10 +1,10 @@
 {
  "version": 1,
  "status": "healthy",
- "lastAttempt": "2026-12-19T10:33:14+02:00",
- "lastSuccessfulUpdate": "2026-12-19T10:33:14+02:00",
- "buildDurationSeconds": 81.8,
- "basketnewsRequests": 111,
+ "lastAttempt": "2026-12-19T10:49:15+02:00",
+ "lastSuccessfulUpdate": "2026-12-19T10:49:15+02:00",
+ "buildDurationSeconds": 47.1,
+ "basketnewsRequests": 63,
  "failedRequests": 0,
  "playersProcessed": 339,
  "pagesGenerated": 2450,
@@ -17,54 +17,48 @@
   "euroleague": "ok"
  },
  "lastSuccess": {
-  "at": "2026-12-19T10:33:14+02:00",
-  "startedAt": "2026-12-19T10:31:52+02:00",
+  "at": "2026-12-19T10:49:15+02:00",
+  "startedAt": "2026-12-19T10:48:28+02:00",
   "status": "healthy",
   "device": "mac",
-  "version": "bf817ab1e6",
-  "durationSeconds": 81.8,
+  "version": "a3422796f6",
+  "durationSeconds": 47.1,
   "requests": {
    "basketnews": {
-    "requests": 111,
+    "requests": 63,
     "retries": 0,
     "failures": 0,
-    "bytes": 1341947
+    "bytes": 495988
    },
    "advanced-stats": {
-    "requests": 5,
+    "requests": 3,
     "retries": 0,
     "failures": 0,
-    "bytes": 479964
+    "bytes": 296055
    },
    "injury-report": {
     "requests": 1,
     "retries": 0,
     "failures": 0,
-    "bytes": 104983
+    "bytes": 105173
    },
-   "rosters": {
+   "euroleague": {
     "requests": 1,
     "retries": 0,
     "failures": 0,
-    "bytes": 116599
-   },
-   "euroleague": {
-    "requests": 6,
-    "retries": 0,
-    "failures": 0,
-    "bytes": 81996
+    "bytes": 54191
    },
    "wikidata": {
     "requests": 22,
-    "retries": 4,
+    "retries": 3,
     "failures": 0,
-    "bytes": 1452
+    "bytes": 832616
    },
    "basketnews-web": {
     "requests": 6,
     "retries": 0,
     "failures": 0,
-    "bytes": 4391286
+    "bytes": 4389415
    }
   },
   "pages": 2450,
