@@ -28869,6 +28869,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Round 18 (illness, tested positive for COVID-19)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T12:10+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (illness, tested positive for COVID-19), unavailable for domestic league game on Sunday (12.20)"
             }
           ]
         }
@@ -31901,7 +31908,27 @@
       ],
       "name": "Guerschon Yabusele",
       "club": "Panathinaikos"
+    },
+    "36152": {
+      "episodes": [
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T12:10+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "Unavailable for Sunday's ACB League game due to left ankle sprain"
+            }
+          ]
+        }
+      ],
+      "name": "TJ Shorts II",
+      "club": "Valencia Basket"
     }
   },
-  "updatedAt": "2026-12-20T10:05:55"
+  "updatedAt": "2026-12-20T12:10:43"
 }
