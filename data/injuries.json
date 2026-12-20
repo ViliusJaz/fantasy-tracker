@@ -12261,7 +12261,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-20",
           "lastSeen": "2026-12-20",
           "updates": [
             {
@@ -12317,6 +12317,13 @@
               "date": "2026-12-18",
               "at": "2026-12-18T10:48+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 15-18 (coach's decision)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T16:29+02:00",
+              "status": "ready",
               "return": "Round 19",
               "comment": "DNP in Rounds 15-18 (coach's decision)"
             }
@@ -12965,6 +12972,20 @@
               "status": "ready",
               "return": "",
               "comment": "Išbrauktas iš traumų sąrašo"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T16:29+02:00",
+              "status": "out",
+              "return": "",
+              "comment": ""
             }
           ]
         }
@@ -19162,6 +19183,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T16:29+02:00",
+              "status": "out",
+              "return": "",
+              "comment": ""
+            }
+          ]
         }
       ],
       "name": "Ąžuolas Tubelis",
@@ -23391,7 +23426,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-20",
           "lastSeen": "2026-12-20",
           "updates": [
             {
@@ -23419,6 +23454,13 @@
               "date": "2026-12-18",
               "at": "2026-12-18T10:48+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T16:29+02:00",
+              "status": "ready",
               "return": "Round 19",
               "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
             }
@@ -25402,6 +25444,20 @@
               "status": "ready",
               "return": "",
               "comment": "Išbrauktas iš traumų sąrašo"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T16:29+02:00",
+              "status": "out",
+              "return": "",
+              "comment": ""
             }
           ]
         }
@@ -31781,7 +31837,7 @@
       "episodes": [
         {
           "start": "2026-12-18",
-          "end": null,
+          "end": "2026-12-20",
           "lastSeen": "2026-12-20",
           "updates": [
             {
@@ -31790,6 +31846,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Round 18 (undisclosed)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T16:29+02:00",
+              "status": "ready",
+              "return": "Round 19",
+              "comment": "Played in the domestic league on Sunday after DNP in Round 18 (paternity)"
             }
           ]
         }
@@ -31984,5 +32047,5 @@
       "club": "Hapoel IBI Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-20T13:13:10"
+  "updatedAt": "2026-12-20T16:29:01"
 }
