@@ -23576,6 +23576,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T13:13+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Parted ways with club due to personal reasons"
+            }
+          ]
         }
       ],
       "name": "T.J. Warren",
@@ -31928,7 +31942,47 @@
       ],
       "name": "TJ Shorts II",
       "club": "Valencia Basket"
+    },
+    "34830": {
+      "episodes": [
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T13:13+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "New signing (12.20)"
+            }
+          ]
+        }
+      ],
+      "name": "Reggie Perry",
+      "club": "Besiktas Istanbul"
+    },
+    "39676": {
+      "episodes": [
+        {
+          "start": "2026-12-20",
+          "end": null,
+          "lastSeen": "2026-12-20",
+          "updates": [
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T13:13+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Leave the team (12.19)"
+            }
+          ]
+        }
+      ],
+      "name": "Eugene German",
+      "club": "Hapoel IBI Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-20T12:10:43"
+  "updatedAt": "2026-12-20T13:13:10"
 }
