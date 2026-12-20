@@ -12991,7 +12991,7 @@
         },
         {
           "start": "2026-12-20",
-          "end": null,
+          "end": "2026-12-20",
           "lastSeen": "2026-12-20",
           "updates": [
             {
@@ -13000,6 +13000,13 @@
               "status": "out",
               "return": "",
               "comment": ""
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T17:15+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -19200,7 +19207,7 @@
         },
         {
           "start": "2026-12-20",
-          "end": null,
+          "end": "2026-12-20",
           "lastSeen": "2026-12-20",
           "updates": [
             {
@@ -19209,6 +19216,13 @@
               "status": "out",
               "return": "",
               "comment": ""
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T17:15+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -32082,5 +32096,5 @@
       "club": "Hapoel IBI Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-20T17:00:18"
+  "updatedAt": "2026-12-20T17:15:54"
 }
