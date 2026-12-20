@@ -5483,6 +5483,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T18:37+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.19)"
             }
           ]
         }
@@ -21200,6 +21207,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.12)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T18:37+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.19)"
             }
           ]
         }
@@ -26860,6 +26874,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media."
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T18:37+02:00",
+              "status": "expected",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media. Played in the domestic league (12.19)"
             }
           ]
         }
@@ -29486,6 +29507,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 11-18 (calf tear)"
+            },
+            {
+              "date": "2026-12-20",
+              "at": "2026-12-20T18:37+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.19)"
             }
           ]
         }
@@ -32096,5 +32124,5 @@
       "club": "Hapoel IBI Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-20T17:15:54"
+  "updatedAt": "2026-12-20T18:37:34"
 }
