@@ -7689,6 +7689,13 @@
               "status": "doubtful",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -8258,6 +8265,13 @@
               "date": "2026-12-21",
               "at": "2026-12-21T09:46+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 1-18 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-18 (coach's decision). Played in the domestic league (12.20)"
             }
@@ -8857,6 +8871,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-19 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 1-18 (coach's decision). Played in the domestic league (12.20)"
             }
           ]
         }
@@ -9039,6 +9060,13 @@
               "date": "2026-12-21",
               "at": "2026-12-21T10:19+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (lower back muscle spasm). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
               "return": "Round 19",
               "comment": "DNP in Round 18 (lower back muscle spasm). DNP in the domestic league (12.20)"
             }
@@ -9729,6 +9757,13 @@
               "date": "2026-12-21",
               "at": "2026-12-21T09:46+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
             }
@@ -24721,6 +24756,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "Suffered injury in Round 17 and DNP in Round 18. DNP in the doemstic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "Suffered injury in Round 17 and DNP in Round 18. DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -25398,6 +25440,13 @@
               "date": "2026-12-21",
               "at": "2026-12-21T09:46+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 9-18. DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
               "return": "Round 19",
               "comment": "DNP in Rounds 9-18. DNP in the domestic league (12.20)"
             }
@@ -28604,6 +28653,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 13-18 (coach's decision). Currently has a groin issue"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 13-18 (coach's decision). Currently has a groin issue"
             }
           ]
         }
@@ -29385,6 +29441,13 @@
               "date": "2026-12-20",
               "at": "2026-12-20T12:10+02:00",
               "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (illness, tested positive for COVID-19), unavailable for domestic league game on Sunday (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
               "return": "Round 19",
               "comment": "DNP in Round 18 (illness, tested positive for COVID-19), unavailable for domestic league game on Sunday (12.20)"
             }
@@ -31062,7 +31125,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-21",
           "lastSeen": "2026-12-21",
           "updates": [
             {
@@ -31099,6 +31162,13 @@
               "status": "doubtful",
               "return": "Round 19",
               "comment": "Not included in 12-man roster after being out due to a hamstring strain and amid departure reports. DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -31687,6 +31757,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (illness). DNP in the doemstic league (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "uncertain",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (illness). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -32567,6 +32644,13 @@
               "status": "doubtful",
               "return": "Round 19",
               "comment": "Suffering from left knee bone edema after early exit vs. Bayern, no clear timetable for return"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Suffering from left knee bone edema after early exit vs. Bayern, no clear timetable for return"
             }
           ]
         }
@@ -32625,7 +32709,7 @@
       "episodes": [
         {
           "start": "2026-12-20",
-          "end": null,
+          "end": "2026-12-21",
           "lastSeen": "2026-12-21",
           "updates": [
             {
@@ -32634,6 +32718,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "Leave the team (12.19)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -32654,6 +32745,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "Suffered lower back discomfort during domestic league game (12.20)"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T20:23+02:00",
+              "status": "expected",
+              "return": "Round 19",
+              "comment": "Suffered lower back discomfort during domestic league game (12.20). Travels with team to Munich"
             }
           ]
         }
@@ -32682,5 +32780,5 @@
       "club": "Virtus Bologna"
     }
   },
-  "updatedAt": "2026-12-21T11:44:12"
+  "updatedAt": "2026-12-21T20:23:34"
 }
