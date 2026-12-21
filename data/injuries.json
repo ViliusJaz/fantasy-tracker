@@ -10622,10 +10622,24 @@
               "comment": "Included in 12-man roster and set for his season debut after the Achilles injury"
             }
           ]
+        },
+        {
+          "start": "2026-12-21",
+          "end": null,
+          "lastSeen": "2026-12-21",
+          "updates": [
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T11:02+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Ruled out for Round 19 due to knee pain"
+            }
+          ]
         }
       ],
       "name": "Vanja Marinkovic",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "15928": {
       "episodes": [
@@ -29144,6 +29158,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "Suffered a finger fracture in Round 15. Underwent surgery, out indefinitely"
+            },
+            {
+              "date": "2026-12-21",
+              "at": "2026-12-21T11:02+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but will start light training on 12.24"
             }
           ]
         }
@@ -32661,5 +32682,5 @@
       "club": "Virtus Bologna"
     }
   },
-  "updatedAt": "2026-12-21T10:19:39"
+  "updatedAt": "2026-12-21T11:02:20"
 }
