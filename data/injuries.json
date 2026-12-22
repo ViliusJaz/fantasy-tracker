@@ -893,6 +893,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Not included in 12-man roster after DNP in Rounds 1-18 (coach's decision)"
             }
           ]
         }
@@ -4795,6 +4802,20 @@
               "status": "ready",
               "return": "Round 5",
               "comment": "Cleared to play and included in 12-man roster"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-22",
+          "end": null,
+          "lastSeen": "2026-12-22",
+          "updates": [
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Not in 12-man roster for Round 19 (injury management)"
             }
           ]
         }
@@ -15031,7 +15052,7 @@
         },
         {
           "start": "2026-11-24",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -15089,6 +15110,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 14-18 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "ready",
+              "return": "Round 19",
+              "comment": "Included in 12-man roster after DNP in Rounds 14-18 (coach's decision)"
             }
           ]
         }
@@ -23405,6 +23433,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (undisclosed injury). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Ruled out for Round 19 after DNP in Rounds 17-18 (undisclosed injury)"
             }
           ]
         }
@@ -24803,7 +24838,7 @@
         },
         {
           "start": "2026-12-20",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -24833,6 +24868,13 @@
               "status": "expected",
               "return": "Round 19",
               "comment": "Suffered injury in Round 17 and DNP in Round 18. DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "ready",
+              "return": "Round 19",
+              "comment": "Included in 12-man roster after DNP in Round 18 (minor injury)"
             }
           ]
         }
@@ -28801,6 +28843,20 @@
               "comment": "Included in 12-man roster after DNP in Rounds 10-11 (ankle injury)"
             }
           ]
+        },
+        {
+          "start": "2026-12-22",
+          "end": null,
+          "lastSeen": "2026-12-22",
+          "updates": [
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Not in 12-man roster in Round 19 (injury management)"
+            }
+          ]
         }
       ],
       "name": "Sertac Sanli",
@@ -30268,6 +30324,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "DNP in Rounds 11-18 (coach's decision). DNP in the doemstic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Not included in 12-man roster after DNP in Rounds 11-18 (coach's decision)"
             }
           ]
         }
@@ -32330,6 +32393,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "Suffered an injury in Round 15, not in 12-man roster in Rounds 16-18. DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Ruled out for Round 19 after DNP in Rounds 16-18 (undisclosed injury)"
             }
           ]
         }
@@ -32437,7 +32507,7 @@
       "episodes": [
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -32481,6 +32551,13 @@
               "status": "expected",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (right ankle injury). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "ready",
+              "return": "Round 19",
+              "comment": "Included in 12-man roster after DNP in Rounds 17-18 (right ankle injury)"
             }
           ]
         }
@@ -32857,7 +32934,7 @@
       "episodes": [
         {
           "start": "2026-12-20",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -32866,6 +32943,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "New signing (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:32+02:00",
+              "status": "ready",
+              "return": "Round 19",
+              "comment": "Included in 12-man roster and set for his debut (new signing)"
             }
           ]
         }
@@ -32975,5 +33059,5 @@
       "club": "Maccabi Rapyd Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-22T18:00:49"
+  "updatedAt": "2026-12-22T18:32:13"
 }
