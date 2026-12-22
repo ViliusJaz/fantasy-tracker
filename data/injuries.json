@@ -22626,6 +22626,13 @@
               "status": "doubtful",
               "return": "Round 19",
               "comment": "Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:00+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot"
             }
           ]
         }
@@ -31265,7 +31272,7 @@
         },
         {
           "start": "2026-12-22",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -31274,6 +31281,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "New signing (12.21)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:00+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -32939,7 +32953,27 @@
       ],
       "name": "Derrick Alston Jr.",
       "club": "Virtus Bologna"
+    },
+    "35087": {
+      "episodes": [
+        {
+          "start": "2026-12-22",
+          "end": null,
+          "lastSeen": "2026-12-22",
+          "updates": [
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T18:00+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Did not travel with the team to Istanbul for Round 19 (coach's decision)"
+            }
+          ]
+        }
+      ],
+      "name": "Roman Sorkin",
+      "club": "Maccabi Rapyd Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-22T16:58:13"
+  "updatedAt": "2026-12-22T18:00:49"
 }
