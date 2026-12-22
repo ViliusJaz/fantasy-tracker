@@ -15821,6 +15821,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T21:11+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -23211,6 +23218,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 13-18 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T21:11+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 13-18 (coach's decision). Played in the domestic league (12.20)"
             }
           ]
         }
@@ -23285,7 +23299,7 @@
         },
         {
           "start": "2026-12-18",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -23306,6 +23320,13 @@
               "date": "2026-12-21",
               "at": "2026-12-21T09:46+02:00",
               "status": "expected",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T21:11+02:00",
+              "status": "ready",
               "return": "Round 19",
               "comment": "DNP in Round 18 (coach's decision). Played in the domestic league (12.20)"
             }
@@ -33205,5 +33226,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-22T20:55:44"
+  "updatedAt": "2026-12-22T21:11:27"
 }
