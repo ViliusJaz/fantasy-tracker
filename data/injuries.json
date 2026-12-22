@@ -17469,6 +17469,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 2-18 (coach's decision). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T19:52+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 2-18 (coach's decision). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -22467,6 +22474,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T19:52+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.20)"
             }
           ]
         }
@@ -26265,7 +26279,7 @@
         },
         {
           "start": "2026-12-18",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -26286,6 +26300,13 @@
               "date": "2026-12-21",
               "at": "2026-12-21T09:46+02:00",
               "status": "expected",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 15-18 (coach's decision).Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T19:52+02:00",
+              "status": "ready",
               "return": "Round 19",
               "comment": "DNP in Rounds 15-18 (coach's decision).Played in the domestic league (12.20)"
             }
@@ -32807,6 +32828,13 @@
               "status": "expected",
               "return": "Round 19",
               "comment": "DNP in Round 18 (coach's decision). Played in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T19:52+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (coach's decision). Played in the domestic league (12.20)"
             }
           ]
         }
@@ -33059,5 +33087,5 @@
       "club": "Maccabi Rapyd Tel Aviv"
     }
   },
-  "updatedAt": "2026-12-22T18:32:13"
+  "updatedAt": "2026-12-22T19:52:56"
 }
