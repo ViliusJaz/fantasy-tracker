@@ -32769,6 +32769,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "Missed Sunday's ACB League game due to left ankle sprain"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T13:02+02:00",
+              "status": "expected",
+              "return": "Round 19",
+              "comment": "Missed Sunday's ACB League game due to left ankle sprain. Resumed full team training on Tuesday (12.22)"
             }
           ]
         }
@@ -32878,5 +32885,5 @@
       "club": "Virtus Bologna"
     }
   },
-  "updatedAt": "2026-12-22T10:32:11"
+  "updatedAt": "2026-12-22T13:02:31"
 }
