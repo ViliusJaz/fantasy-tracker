@@ -15423,6 +15423,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (foot). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T15:07+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (foot). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -30011,6 +30018,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.19)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T15:07+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.19)"
             }
           ]
         }
@@ -31248,6 +31262,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-22",
+          "end": null,
+          "lastSeen": "2026-12-22",
+          "updates": [
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T15:07+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "New signing (12.21)"
+            }
+          ]
         }
       ],
       "name": "Jared Butler",
@@ -31992,6 +32020,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Round 18 (sprained right ankle). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T15:07+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (sprained right ankle). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -32628,6 +32663,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "Injured in Round 18. DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T15:07+02:00",
+              "status": "game-time",
+              "return": "Round 19",
+              "comment": "Injured in Round 18. DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -32885,5 +32927,5 @@
       "club": "Virtus Bologna"
     }
   },
-  "updatedAt": "2026-12-22T13:02:31"
+  "updatedAt": "2026-12-22T15:07:55"
 }
