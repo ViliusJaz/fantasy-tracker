@@ -32364,6 +32364,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (undisclosed issue). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T16:58+02:00",
+              "status": "expected",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 17-18 (undisclosed issue). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -32743,6 +32750,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Round 18 (undisclosed). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T16:58+02:00",
+              "status": "doubtful",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (toe injury). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -32927,5 +32941,5 @@
       "club": "Virtus Bologna"
     }
   },
-  "updatedAt": "2026-12-22T15:07:55"
+  "updatedAt": "2026-12-22T16:58:13"
 }
