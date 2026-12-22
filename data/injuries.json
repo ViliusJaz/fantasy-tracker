@@ -21578,6 +21578,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.19)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T20:24+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.19)"
             }
           ]
         }
@@ -27341,7 +27348,7 @@
         },
         {
           "start": "2026-12-11",
-          "end": null,
+          "end": "2026-12-22",
           "lastSeen": "2026-12-22",
           "updates": [
             {
@@ -27411,6 +27418,13 @@
               "date": "2026-12-20",
               "at": "2026-12-20T18:37+02:00",
               "status": "expected",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media. Played in the domestic league (12.19)"
+            },
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T20:24+02:00",
+              "status": "ready",
               "return": "Round 19",
               "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media. Played in the domestic league (12.19)"
             }
@@ -33085,7 +33099,27 @@
       ],
       "name": "Roman Sorkin",
       "club": "Maccabi Rapyd Tel Aviv"
+    },
+    "35848": {
+      "episodes": [
+        {
+          "start": "2026-12-22",
+          "end": null,
+          "lastSeen": "2026-12-22",
+          "updates": [
+            {
+              "date": "2026-12-22",
+              "at": "2026-12-22T20:24+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Dealing with some physical discomfort, not available in Round 19"
+            }
+          ]
+        }
+      ],
+      "name": "Olivier Nkamhoua",
+      "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-22T19:52:56"
+  "updatedAt": "2026-12-22T20:24:18"
 }
