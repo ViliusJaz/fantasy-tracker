@@ -3474,6 +3474,13 @@
               "status": "doubtful",
               "return": "Round 19",
               "comment": "DNP in Round 18 (foot pain). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T12:48+02:00",
+              "status": "game-time",
+              "return": "Round 19",
+              "comment": "DNP in Round 18 (foot pain). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -10425,6 +10432,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "Minor hamstring injury. Played only 1:28 in the domestic league over the weekend"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T12:48+02:00",
+              "status": "doubtful",
+              "return": "Round 19",
+              "comment": "Minor hamstring injury. Played only 1:28 in the domestic league over the weekend"
             }
           ]
         }
@@ -12214,6 +12228,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 11-18 (coach's decision). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T12:48+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Ruled out for Round 19 after DNP in Rounds 11-18 (coach's decision)"
             }
           ]
         }
@@ -18051,6 +18072,13 @@
               "date": "2026-12-18",
               "at": "2026-12-18T10:48+02:00",
               "status": "doubtful",
+              "return": "Round 19",
+              "comment": "Expected to leave Maccabi"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T12:48+02:00",
+              "status": "out",
               "return": "Round 19",
               "comment": "Expected to leave Maccabi"
             }
@@ -31544,6 +31572,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (minor rib injury). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T12:48+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Ruled out for Round 19 after DNP in Rounds 17-18 (minor rib injury). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -33014,6 +33049,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 17-18 (minor knee injury). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T12:48+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "Ruled out for Round 19 after DNP in Rounds 17-18 (minor knee injury). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -33639,5 +33681,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-23T10:37:43"
+  "updatedAt": "2026-12-23T12:48:35"
 }
