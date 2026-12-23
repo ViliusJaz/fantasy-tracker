@@ -444,6 +444,13 @@
               "status": "doubtful",
               "return": "Round 19",
               "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domesti league (12.20)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T10:06+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -31927,6 +31934,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "DNP in Rounds 15-18 (undisclosed). DNP in the domestic league (12.20)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T10:06+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "DNP in Rounds 15-18 (undisclosed). DNP in the domestic league (12.20)"
             }
           ]
         }
@@ -33063,6 +33077,13 @@
               "status": "expected",
               "return": "Round 19",
               "comment": "Missed Sunday's ACB League game due to left ankle sprain. Resumed full team training on Tuesday (12.22)"
+            },
+            {
+              "date": "2026-12-23",
+              "at": "2026-12-23T10:06+02:00",
+              "status": "expected",
+              "return": "Round 19",
+              "comment": "Missed Sunday's ACB League game due to left ankle sprain. Resumed full team training and traveled to Kaunas (12.22)"
             }
           ]
         }
@@ -33226,5 +33247,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-23T01:25:44"
+  "updatedAt": "2026-12-23T10:06:03"
 }
