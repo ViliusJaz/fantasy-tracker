@@ -11481,7 +11481,7 @@
       }
     },
     "18": {
-      "savedAt": "2026-12-23T10:06:03",
+      "savedAt": "2026-12-23T11:40:25",
       "locked": true,
       "teams": {
         "6aad020218d3307fab854196": {
@@ -11734,7 +11734,7 @@
           ]
         },
         "6aa9427293bf2e3920b7a42d": {
-          "formation": "2-1-2",
+          "formation": "1-2-2",
           "players": [
             {
               "id": "66e6e4314589cab32aef6b7e",
@@ -11743,14 +11743,14 @@
               "captain": false
             },
             {
-              "id": "689b55ca2f216d09c52455c3",
-              "card": "c-2",
+              "id": "64e4a5a70ef7f59c5945f41c",
+              "card": "f-1",
               "slot": "starter",
               "captain": false
             },
             {
-              "id": "66e6e4314589cab32aef6ab0",
-              "card": "f-1",
+              "id": "68c40821a07be49331fea1ea",
+              "card": "f-2",
               "slot": "starter",
               "captain": false
             },
@@ -11758,13 +11758,13 @@
               "id": "66e6e4304589cab32aef6a2d",
               "card": "g-1",
               "slot": "starter",
-              "captain": true
+              "captain": false
             },
             {
-              "id": "66e6e4324589cab32aef6b92",
+              "id": "66e342c6381ef3226370269d",
               "card": "g-2",
               "slot": "starter",
-              "captain": false
+              "captain": true
             },
             {
               "id": "68c40831a07be49331fea2ed",
@@ -11773,25 +11773,25 @@
               "captain": false
             },
             {
-              "id": "68c40810a07be49331fea0e0",
+              "id": "689b55ca2f216d09c52455c3",
               "card": "b-2",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "68c40821a07be49331fea1ea",
+              "id": "68c40810a07be49331fea0e0",
               "card": "b-3",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "66e342c6381ef3226370269d",
+              "id": "66e6e4324589cab32aef6b92",
               "card": "b-4",
               "slot": "bench",
               "captain": false
             },
             {
-              "id": "64e4a5a70ef7f59c5945f41c",
+              "id": "66e6e4314589cab32aef6ab0",
               "card": "b-5",
               "slot": "bench",
               "captain": false
