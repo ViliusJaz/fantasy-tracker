@@ -1,10 +1,10 @@
 {
  "version": 1,
  "status": "healthy",
- "lastAttempt": "2026-12-26T18:10:49+02:00",
- "lastSuccessfulUpdate": "2026-12-26T18:10:49+02:00",
- "buildDurationSeconds": 26.7,
- "basketnewsRequests": 88,
+ "lastAttempt": "2026-12-26T18:26:27+02:00",
+ "lastSuccessfulUpdate": "2026-12-26T18:26:27+02:00",
+ "buildDurationSeconds": 27.3,
+ "basketnewsRequests": 122,
  "failedRequests": 0,
  "playersProcessed": 339,
  "pagesGenerated": 2492,
@@ -17,18 +17,18 @@
   "euroleague": "ok"
  },
  "lastSuccess": {
-  "at": "2026-12-26T18:10:49+02:00",
-  "startedAt": "2026-12-26T18:10:22+02:00",
+  "at": "2026-12-26T18:26:27+02:00",
+  "startedAt": "2026-12-26T18:26:00+02:00",
   "status": "healthy",
   "device": "mac",
-  "version": "34ca0afcfa",
-  "durationSeconds": 26.7,
+  "version": "f101b56670",
+  "durationSeconds": 27.3,
   "requests": {
    "basketnews": {
-    "requests": 88,
+    "requests": 122,
     "retries": 0,
     "failures": 0,
-    "bytes": 526265
+    "bytes": 1240338
    },
    "advanced-stats": {
     "requests": 3,
@@ -40,13 +40,13 @@
     "requests": 1,
     "retries": 0,
     "failures": 0,
-    "bytes": 104507
+    "bytes": 104480
    },
    "euroleague": {
     "requests": 1,
     "retries": 0,
     "failures": 0,
-    "bytes": 55367
+    "bytes": 55342
    }
   },
   "pages": 2492,
