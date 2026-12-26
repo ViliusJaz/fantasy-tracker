@@ -34424,7 +34424,7 @@
         },
         {
           "start": "2026-12-26",
-          "end": null,
+          "end": "2026-12-26",
           "lastSeen": "2026-12-26",
           "updates": [
             {
@@ -34433,6 +34433,13 @@
               "status": "uncertain",
               "return": "Round 19",
               "comment": "New signing (12.21)"
+            },
+            {
+              "date": "2026-12-26",
+              "at": "2026-12-26T17:54+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -34563,5 +34570,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-26T17:39:06"
+  "updatedAt": "2026-12-26T17:54:47"
 }
