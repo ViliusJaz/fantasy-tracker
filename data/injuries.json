@@ -9440,6 +9440,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 18-19 (lower back muscle spasm)"
+            },
+            {
+              "date": "2026-12-26",
+              "at": "2026-12-26T15:25+02:00",
+              "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (26.12)"
             }
           ]
         }
@@ -34282,6 +34289,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return"
+            },
+            {
+              "date": "2026-12-26",
+              "at": "2026-12-26T15:25+02:00",
+              "status": "uncertain",
+              "return": "Round 20",
+              "comment": "Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (26.12)"
             }
           ]
         }
@@ -34528,5 +34542,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-26T11:34:22"
+  "updatedAt": "2026-12-26T15:25:41"
 }
