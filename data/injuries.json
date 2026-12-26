@@ -14060,6 +14060,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "DNP in Round 19 (coach's decision)"
+            },
+            {
+              "date": "2026-12-26",
+              "at": "2026-12-26T18:10+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Out with muscle fiber tear in left calf"
             }
           ]
         }
@@ -34570,5 +34577,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-26T17:54:47"
+  "updatedAt": "2026-12-26T18:10:29"
 }
