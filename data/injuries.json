@@ -3616,6 +3616,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-27",
+          "end": null,
+          "lastSeen": "2026-12-27",
+          "updates": [
+            {
+              "date": "2026-12-27",
+              "at": "2026-12-27T12:03+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks"
+            }
+          ]
         }
       ],
       "name": "Kamar Baldwin",
@@ -34773,5 +34787,5 @@
       "club": "Barça"
     }
   },
-  "updatedAt": "2026-12-27T09:51:04"
+  "updatedAt": "2026-12-27T12:03:54"
 }
