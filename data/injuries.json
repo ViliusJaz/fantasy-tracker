@@ -32610,6 +32610,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Played in Round 19 and in the doemstic league (12.27)"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T18:58+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Played in Round 19 and in the domestic league (12.27)"
             }
           ]
         }
@@ -33094,6 +33101,20 @@
               "status": "ready",
               "return": "",
               "comment": "Išbrauktas iš traumų sąrašo"
+            }
+          ]
+        },
+        {
+          "start": "2026-12-28",
+          "end": null,
+          "lastSeen": "2026-12-28",
+          "updates": [
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T18:58+02:00",
+              "status": "out",
+              "return": "Round 19",
+              "comment": "New signing (12.21)"
             }
           ]
         }
@@ -35178,5 +35199,5 @@
       "club": "Olympiacos"
     }
   },
-  "updatedAt": "2026-12-28T17:13:58"
+  "updatedAt": "2026-12-28T18:58:24"
 }
