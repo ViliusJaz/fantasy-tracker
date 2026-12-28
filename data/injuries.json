@@ -24630,6 +24630,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T12:12+02:00",
+              "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26). He is expected to rejoin team training this week (as of 12.28)"
             }
           ]
         }
@@ -34220,6 +34227,13 @@
               "status": "doubtful",
               "return": "Round 20",
               "comment": "DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle sprain in the first quarter and did not return"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T12:12+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return"
             }
           ]
         }
@@ -35129,5 +35143,5 @@
       "club": "Olympiacos"
     }
   },
-  "updatedAt": "2026-12-28T10:21:12"
+  "updatedAt": "2026-12-28T12:12:01"
 }
