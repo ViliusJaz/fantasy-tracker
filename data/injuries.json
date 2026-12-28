@@ -5075,6 +5075,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Round 19 (injury management). DNP in the domestc league (12.26)"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T20:16+02:00",
+              "status": "doubtful",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (injury management). DNP in the domestc league (12.26)"
             }
           ]
         }
@@ -30416,6 +30423,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Round 19 (injury management). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T20:16+02:00",
+              "status": "doubtful",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (injury management). DNP in the domestic league (12.26)"
             }
           ]
         }
@@ -31504,6 +31518,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26)"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T20:16+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26)"
             }
           ]
         }
@@ -32291,6 +32312,13 @@
               "date": "2026-12-28",
               "at": "2026-12-28T10:21+02:00",
               "status": "uncertain",
+              "return": "Round 20",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26)"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T20:16+02:00",
+              "status": "doubtful",
               "return": "Round 20",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26)"
             }
@@ -35199,5 +35227,5 @@
       "club": "Olympiacos"
     }
   },
-  "updatedAt": "2026-12-28T18:58:24"
+  "updatedAt": "2026-12-28T20:16:41"
 }
