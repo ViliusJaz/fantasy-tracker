@@ -11189,6 +11189,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Out indefinitely, as he has been deregistered from EuroLeague roster"
+            },
+            {
+              "date": "2026-12-28",
+              "at": "2026-12-28T17:13+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Will undergo arthroscopic knee surgery (12.29) after injury in domestic league game. Out indefinitely, as he has been deregistered from EuroLeague roster"
             }
           ]
         }
@@ -35171,5 +35178,5 @@
       "club": "Olympiacos"
     }
   },
-  "updatedAt": "2026-12-28T15:14:52"
+  "updatedAt": "2026-12-28T17:13:58"
 }
