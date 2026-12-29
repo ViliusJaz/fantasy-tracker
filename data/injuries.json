@@ -33014,7 +33014,7 @@
         },
         {
           "start": "2026-12-24",
-          "end": null,
+          "end": "2026-12-30",
           "lastSeen": "2026-12-30",
           "updates": [
             {
@@ -33035,6 +33035,13 @@
               "date": "2026-12-28",
               "at": "2026-12-28T18:58+02:00",
               "status": "out",
+              "return": "Round 20",
+              "comment": "Played in Round 19 and in the domestic league (12.27)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T00:44+02:00",
+              "status": "ready",
               "return": "Round 20",
               "comment": "Played in Round 19 and in the domestic league (12.27)"
             }
@@ -35793,5 +35800,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-30T00:12:25"
+  "updatedAt": "2026-12-30T00:44:55"
 }
