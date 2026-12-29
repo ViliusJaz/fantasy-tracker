@@ -12432,7 +12432,7 @@
         },
         {
           "start": "2026-12-23",
-          "end": null,
+          "end": "2026-12-29",
           "lastSeen": "2026-12-29",
           "updates": [
             {
@@ -12448,6 +12448,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Traveled with the team for Round 19 but did not play after another DNP in Round 18 (coach's decision). Played in the domestic league (12.27)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T21:50+02:00",
+              "status": "ready",
+              "return": "Round 20",
+              "comment": "Included in 12-man lineup for Round 20 after DNP in Rounds 18-19 (coach's decision). Played in the domestic league (12.27)"
             }
           ]
         }
@@ -16303,7 +16310,7 @@
         },
         {
           "start": "2026-12-14",
-          "end": null,
+          "end": "2026-12-29",
           "lastSeen": "2026-12-29",
           "updates": [
             {
@@ -16375,6 +16382,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 17-19 (foot). DNP in the domestic league (12.27)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T21:50+02:00",
+              "status": "ready",
+              "return": "Round 20",
+              "comment": "Included in 12-man lineup for Round 20 after DNP in Rounds 17-19 (foot). DNP in the domestic league (12.27)"
             }
           ]
         }
@@ -31106,6 +31120,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Round 19 (coach's decision). Played in the domestic league (12.25)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T21:50+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (coach's decision). Played in the domestic league (12.25)"
             }
           ]
         }
@@ -34400,6 +34421,13 @@
               "status": "doubtful",
               "return": "Round 20",
               "comment": "DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T21:50+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27)"
             }
           ]
         }
@@ -34804,7 +34832,7 @@
       "episodes": [
         {
           "start": "2026-12-15",
-          "end": null,
+          "end": "2026-12-29",
           "lastSeen": "2026-12-29",
           "updates": [
             {
@@ -34862,6 +34890,13 @@
               "status": "game-time",
               "return": "Round 20",
               "comment": "Traveled with the team for Round 20 after DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T21:50+02:00",
+              "status": "ready",
+              "return": "Round 20",
+              "comment": "Included in 12-man lineup for Round 20 after DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)"
             }
           ]
         }
@@ -35751,5 +35786,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-29T21:34:37"
+  "updatedAt": "2026-12-29T21:50:23"
 }
