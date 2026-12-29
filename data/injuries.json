@@ -3386,6 +3386,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.25)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:54+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 after DNP in Rounds 17-19 (coach's decision)"
             }
           ]
         }
@@ -33000,6 +33007,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:54+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 after DNP in Rounds 17-19 (minor rib injury)"
             }
           ]
         }
@@ -34624,6 +34638,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:54+02:00",
+              "status": "game-time",
+              "return": "Round 20",
+              "comment": "Traveled with the team for Round 20 after DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)"
             }
           ]
         }
@@ -35450,5 +35471,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-29T11:38:24"
+  "updatedAt": "2026-12-29T11:54:05"
 }
