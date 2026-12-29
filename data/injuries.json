@@ -35565,7 +35565,7 @@
         },
         {
           "start": "2026-12-29",
-          "end": null,
+          "end": "2026-12-29",
           "lastSeen": "2026-12-29",
           "updates": [
             {
@@ -35574,6 +35574,13 @@
               "status": "expected",
               "return": "Round 19",
               "comment": "New signing (12.21). Played in the domestic league (12.26-28)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T22:06+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -35786,5 +35793,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-29T21:50:23"
+  "updatedAt": "2026-12-29T22:06:07"
 }
