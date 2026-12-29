@@ -89,6 +89,13 @@
               "status": "expected",
               "return": "Round 20",
               "comment": "Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "game-time",
+              "return": "Round 20",
+              "comment": "Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)"
             }
           ]
         }
@@ -5103,6 +5110,13 @@
               "status": "doubtful",
               "return": "Round 20",
               "comment": "DNP in Round 19 (injury management). DNP in the domestc league (12.26)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "game-time",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (injury management). DNP in the domestc league (12.26)"
             }
           ]
         }
@@ -5456,6 +5470,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "doubtful",
+              "return": "Round 20",
+              "comment": "Fully practiced ahead of Round 20, but is still expected to miss the game (hamstring injury)"
             }
           ]
         }
@@ -18483,6 +18504,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in the domestic league (12.27) due to muscular discomfort in his right leg"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "doubtful",
+              "return": "Round 20",
+              "comment": "Doubtful for Round 20, per the team's injury report due to a right leg muscle strain in the domestic league (12.27)"
             }
           ]
         }
@@ -22712,6 +22740,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 7-19 (coach's decision). Played in the domestic league (12.25)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "expected",
+              "return": "Round 20",
+              "comment": "Expected to be registered for Round 20 after DNP in Rounds 7-19 (coach's decision)"
             }
           ]
         }
@@ -23900,6 +23935,13 @@
               "status": "doubtful",
               "return": "Round 20",
               "comment": "Suffered ankle injury in the domestic league (12.21). DNP in Round 19 and DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "expected",
+              "return": "Round 20",
+              "comment": "Expected to play in Round 20 despite an ankle injury in the domestic league (12.21) after DNP in Round 19."
             }
           ]
         }
@@ -27010,6 +27052,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 9-19 (coach's decision). DNP in the domestic league (12.27)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 after DNP in Rounds 9-19 (coach's decision)"
             }
           ]
         }
@@ -28911,6 +28960,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Missed domestic league game against Galil Elyon (12.25) for personal reasons"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "expected",
+              "return": "Round 20",
+              "comment": "Expected to return after missing a domestic league game (childbirth)"
             }
           ]
         }
@@ -29835,6 +29891,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Part ways with the club for family reasons"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Parted ways with the club for family reasons"
             }
           ]
         }
@@ -30403,6 +30466,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 13-19 (coach's decision). Currently has a groin issue"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 (groind) after DNP in Rounds 13-19 (coach's decision)"
             }
           ]
         }
@@ -30505,6 +30575,13 @@
               "date": "2026-12-28",
               "at": "2026-12-28T20:16+02:00",
               "status": "doubtful",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (injury management). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "game-time",
               "return": "Round 20",
               "comment": "DNP in Round 19 (injury management). DNP in the domestic league (12.26)"
             }
@@ -31602,6 +31679,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 after DNP in Rounds 13-19 due to a meniscus injury and surgery. Estimated return is Round 21"
             }
           ]
         }
@@ -32396,6 +32480,13 @@
               "date": "2026-12-28",
               "at": "2026-12-28T20:16+02:00",
               "status": "doubtful",
+              "return": "Round 20",
+              "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "game-time",
               "return": "Round 20",
               "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26)"
             }
@@ -33227,6 +33318,13 @@
               "status": "out",
               "return": "Round 19",
               "comment": "New signing (12.21)"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (new signing)"
             }
           ]
         }
@@ -34799,6 +34897,13 @@
               "status": "questionable",
               "return": "Round 20",
               "comment": "Has not travelled with the team for personal reasons. His flight booked for game day"
+            },
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "game-time",
+              "return": "Round 20",
+              "comment": "Has not traveled with the team for personal reasons. His flight is booked for game day."
             }
           ]
         }
@@ -35323,7 +35428,27 @@
       ],
       "name": "Jordan Loyd",
       "club": "Olympiacos"
+    },
+    "36143": {
+      "episodes": [
+        {
+          "start": "2026-12-29",
+          "end": null,
+          "lastSeen": "2026-12-29",
+          "updates": [
+            {
+              "date": "2026-12-29",
+              "at": "2026-12-29T11:38+02:00",
+              "status": "doubtful",
+              "return": "Round 20",
+              "comment": "Suffered an injury in the domestic league on Monday"
+            }
+          ]
+        }
+      ],
+      "name": "Bodian Massa",
+      "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-29T10:20:07"
+  "updatedAt": "2026-12-29T11:38:24"
 }
