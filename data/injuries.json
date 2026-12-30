@@ -970,6 +970,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 1-19 (coach's decision)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 1-19 (coach's decision)"
             }
           ]
         }
@@ -3988,6 +3995,13 @@
               "date": "2026-12-23",
               "at": "2026-12-23T10:37+02:00",
               "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 2-19 (coach's decision)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "out",
               "return": "Round 20",
               "comment": "DNP in Rounds 2-19 (coach's decision)"
             }
@@ -24165,7 +24179,7 @@
         },
         {
           "start": "2026-12-21",
-          "end": null,
+          "end": "2026-12-30",
           "lastSeen": "2026-12-30",
           "updates": [
             {
@@ -24200,6 +24214,13 @@
               "date": "2026-12-29",
               "at": "2026-12-29T10:20+02:00",
               "status": "expected",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (illness). Played in the domestic league (12.26-28)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "ready",
               "return": "Round 20",
               "comment": "DNP in Round 19 (illness). Played in the domestic league (12.26-28)"
             }
@@ -25083,7 +25104,7 @@
         },
         {
           "start": "2026-12-16",
-          "end": null,
+          "end": "2026-12-30",
           "lastSeen": "2026-12-30",
           "updates": [
             {
@@ -25155,6 +25176,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26). He is expected to rejoin team training this week (as of 12.28)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "ready",
+              "return": "Round 20",
+              "comment": "Included in 12-man lineup after DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26)"
             }
           ]
         }
@@ -25513,6 +25541,13 @@
               "date": "2026-12-29",
               "at": "2026-12-29T10:20+02:00",
               "status": "expected",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "out",
               "return": "Round 20",
               "comment": "DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)"
             }
@@ -27039,6 +27074,13 @@
               "date": "2026-12-27",
               "at": "2026-12-27T09:51+02:00",
               "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "out",
               "return": "Round 20",
               "comment": "DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)"
             }
@@ -32746,6 +32788,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 11-19 (coach's decision). Played in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 11-19 (coach's decision). Played in the domestic league (12.26)"
             }
           ]
         }
@@ -36048,13 +36097,20 @@
         },
         {
           "start": "2026-12-30",
-          "end": null,
+          "end": "2026-12-30",
           "lastSeen": "2026-12-30",
           "updates": [
             {
               "date": "2026-12-30",
               "at": "2026-12-30T09:24+02:00",
               "status": "expected",
+              "return": "Round 19",
+              "comment": "New signing (12.21). Played in the domestic league (12.26-28)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:34+02:00",
+              "status": "ready",
               "return": "Round 19",
               "comment": "New signing (12.21). Played in the domestic league (12.26-28)"
             }
@@ -36276,5 +36332,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-30T20:18:35"
+  "updatedAt": "2026-12-30T20:34:20"
 }
