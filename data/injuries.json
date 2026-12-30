@@ -16934,6 +16934,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:50+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)"
             }
           ]
         }
@@ -24854,6 +24861,13 @@
               "date": "2026-12-27",
               "at": "2026-12-27T09:51+02:00",
               "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 13-19 (coach's decision). Played in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:50+02:00",
+              "status": "out",
               "return": "Round 20",
               "comment": "DNP in Rounds 13-19 (coach's decision). Played in the domestic league (12.26)"
             }
@@ -36158,7 +36172,7 @@
       "episodes": [
         {
           "start": "2026-12-21",
-          "end": null,
+          "end": "2026-12-30",
           "lastSeen": "2026-12-30",
           "updates": [
             {
@@ -36195,6 +36209,13 @@
               "status": "expected",
               "return": "Round 20",
               "comment": "Expected to return after DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:50+02:00",
+              "status": "ready",
+              "return": "Round 20",
+              "comment": "Included in 12-man lineup for Round 20 after DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)"
             }
           ]
         }
@@ -36332,5 +36353,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-30T20:34:20"
+  "updatedAt": "2026-12-30T20:50:06"
 }
