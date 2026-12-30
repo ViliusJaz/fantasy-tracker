@@ -33769,10 +33769,24 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-30",
+          "end": null,
+          "lastSeen": "2026-12-30",
+          "updates": [
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T18:55+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Coach's decision"
+            }
+          ]
         }
       ],
       "name": "Killian Hayes",
-      "club": "FC Barcelona"
+      "club": "Barça"
     },
     "35498": {
       "episodes": [
@@ -36192,5 +36206,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-30T13:08:12"
+  "updatedAt": "2026-12-30T18:55:54"
 }
