@@ -8562,6 +8562,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Missed domestic game (12.27)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T20:18+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Not registered for Round 20 (coach's decision), missed domestic game (12.27)"
             }
           ]
         }
@@ -36269,5 +36276,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-30T19:11:38"
+  "updatedAt": "2026-12-30T20:18:35"
 }
