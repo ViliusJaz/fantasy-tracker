@@ -96,6 +96,13 @@
               "status": "game-time",
               "return": "Round 20",
               "comment": "Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "expected",
+              "return": "Round 20",
+              "comment": "Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)"
             }
           ]
         }
@@ -15121,6 +15128,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Included in 12-man roster but DNP in Round 19 after DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)"
             }
           ]
         }
@@ -15477,6 +15491,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "Included in 12-man roster but DNP in Round 19. DNP in Rounds 1-16 and 18 (coach's decision). Played in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "uncertain",
+              "return": "Round 20",
+              "comment": "DNP in Rounds 1-19 (coach's decision)"
             }
           ]
         }
@@ -19728,6 +19749,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks)"
             }
           ]
         }
@@ -30650,6 +30678,13 @@
               "status": "doubtful",
               "return": "Round 20",
               "comment": "Carried off the court in Round 19 after scary fall. Missed domestic game vs. Maxima Roma (12.27)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 after being carried off the court in Round 19 after scary fall"
             }
           ]
         }
@@ -32760,6 +32795,20 @@
               "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
+        },
+        {
+          "start": "2026-12-30",
+          "end": null,
+          "lastSeen": "2026-12-30",
+          "updates": [
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "game-time",
+              "return": "Round 20",
+              "comment": "Undisclosed"
+            }
+          ]
         }
       ],
       "name": "Bruno Fernando",
@@ -34335,6 +34384,13 @@
               "status": "uncertain",
               "return": "Round 20",
               "comment": "DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "out",
+              "return": "Round 20",
+              "comment": "Ruled out for Round 20 after DNP in Rounds 15-19 (undisclosed)"
             }
           ]
         }
@@ -34852,6 +34908,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11)"
+            },
+            {
+              "date": "2026-12-30",
+              "at": "2026-12-30T13:08+02:00",
+              "status": "game-time",
+              "return": "Round 20",
+              "comment": "Upgraded to GTD ahead of Round 20 after hamstring injury in Round 16"
             }
           ]
         }
@@ -36129,5 +36192,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2026-12-30T09:56:10"
+  "updatedAt": "2026-12-30T13:08:12"
 }
