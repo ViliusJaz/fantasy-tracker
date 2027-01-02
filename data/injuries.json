@@ -934,7 +934,7 @@
         {
           "start": "2026-12-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-20",
@@ -1308,7 +1308,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -1344,19 +1344,26 @@
               "status": "out",
               "return": "Round 21",
               "comment": "Deregistered from EuroLeague roster (12.28), expected to be loaned to ASVEL"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "uncertain",
+              "return": "Round 21",
+              "comment": "New signing from Crvena Zvezda (12.29)"
             }
           ]
         }
       ],
       "name": "Patrick Baldwin Jr.",
-      "club": "Crvena zvezda Meridianbet"
+      "club": "LDLC ASVEL Villeurbanne"
     },
     "39633": {
       "episodes": [
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -1909,7 +1916,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-20",
@@ -1992,7 +1999,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2198,7 +2205,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2322,7 +2329,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -2804,7 +2811,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -3336,7 +3343,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-13",
@@ -3774,13 +3781,20 @@
         {
           "start": "2026-12-27",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-27",
               "at": "2026-12-27T12:03+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
               "comment": "Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks"
             }
           ]
@@ -3794,7 +3808,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -4303,7 +4317,7 @@
         {
           "start": "2026-12-31",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-31",
@@ -4760,7 +4774,7 @@
         {
           "start": "2026-12-18",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-18",
@@ -4947,7 +4961,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-25",
@@ -5036,7 +5050,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-22",
@@ -5249,7 +5263,7 @@
         {
           "start": "2026-12-22",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-22",
@@ -5324,7 +5338,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-29",
@@ -5539,7 +5553,7 @@
         {
           "start": "2026-11-06",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-06",
@@ -6022,7 +6036,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -6497,7 +6511,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-29",
@@ -6904,7 +6918,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-17",
@@ -7035,7 +7049,7 @@
         {
           "start": "2026-12-18",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-18",
@@ -7631,7 +7645,7 @@
         {
           "start": "2026-10-30",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-30",
@@ -7715,6 +7729,13 @@
               "at": "2026-12-24T11:22+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Out indefinitely, as he's not included in official Euroleague roster"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
               "comment": "Out indefinitely, as he's not included in official Euroleague roster"
             }
           ]
@@ -8199,7 +8220,7 @@
         {
           "start": "2026-10-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-24",
@@ -8687,7 +8708,7 @@
         {
           "start": "2026-12-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-28",
@@ -8840,7 +8861,7 @@
         {
           "start": "2026-10-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-29",
@@ -9354,7 +9375,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -9845,7 +9866,7 @@
         {
           "start": "2026-12-18",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-18",
@@ -9989,7 +10010,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -10368,7 +10389,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -10757,7 +10778,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -11524,7 +11545,7 @@
         {
           "start": "2026-11-16",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-16",
@@ -11655,7 +11676,7 @@
         {
           "start": "2026-12-21",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-21",
@@ -11930,7 +11951,7 @@
         {
           "start": "2026-09-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-28",
@@ -12948,7 +12969,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-12",
@@ -13634,7 +13655,7 @@
         {
           "start": "2026-12-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-20",
@@ -13677,6 +13698,13 @@
               "status": "out",
               "return": "Round 20",
               "comment": "DNP in Rounds 15-19 (coach's decision). DNP in domestic action (12.26). Does not travel with the team to Belgrade"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
+              "comment": "Deregistered from EuroLeague roster (01.01), loaned to Joventut"
             }
           ]
         }
@@ -14675,7 +14703,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -15309,7 +15337,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -16947,7 +16975,7 @@
         {
           "start": "2026-11-13",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-13",
@@ -17261,7 +17289,7 @@
         {
           "start": "2026-10-31",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-31",
@@ -17638,7 +17666,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-25",
@@ -18119,7 +18147,7 @@
         {
           "start": "2026-12-31",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-31",
@@ -18554,7 +18582,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-29",
@@ -18672,7 +18700,7 @@
         {
           "start": "2026-09-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-09-29",
@@ -19319,7 +19347,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-14",
@@ -19361,6 +19389,13 @@
               "at": "2026-12-29T10:20+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Deregistered from EuroLeague roster (12.28)"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
               "comment": "Deregistered from EuroLeague roster (12.28)"
             }
           ]
@@ -19605,7 +19640,7 @@
         {
           "start": "2026-12-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-29",
@@ -19639,7 +19674,7 @@
         {
           "start": "2026-10-01",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-01",
@@ -19986,7 +20021,7 @@
         {
           "start": "2026-12-12",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-12",
@@ -20139,7 +20174,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-11",
@@ -20680,7 +20715,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-20",
@@ -21472,7 +21507,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-07",
@@ -21597,7 +21632,7 @@
         {
           "start": "2026-10-07",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-07",
@@ -21910,7 +21945,7 @@
         {
           "start": "2026-10-12",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-12",
@@ -22474,7 +22509,7 @@
         {
           "start": "2026-12-13",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-13",
@@ -23619,7 +23654,7 @@
         {
           "start": "2026-11-22",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-22",
@@ -23668,6 +23703,13 @@
               "at": "2026-12-24T11:22+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
               "comment": "Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months"
             }
           ]
@@ -23863,7 +23905,7 @@
         {
           "start": "2026-12-30",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-30",
@@ -24619,7 +24661,7 @@
         {
           "start": "2026-10-14",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-14",
@@ -25009,7 +25051,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-19",
@@ -25815,7 +25857,7 @@
         {
           "start": "2026-12-23",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-23",
@@ -26052,7 +26094,7 @@
         {
           "start": "2026-12-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-20",
@@ -26094,6 +26136,13 @@
               "at": "2026-12-28T15:14+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Ruled out for Round 20 (virus). Played in the domestic league (12.26)"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "uncertain",
+              "return": "Round 21",
               "comment": "Ruled out for Round 20 (virus). Played in the domestic league (12.26)"
             }
           ]
@@ -26719,7 +26768,7 @@
         {
           "start": "2026-12-30",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-30",
@@ -27091,7 +27140,7 @@
         {
           "start": "2026-10-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-20",
@@ -27182,6 +27231,13 @@
               "at": "2026-12-24T11:22+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
               "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
             }
           ]
@@ -27362,7 +27418,7 @@
         {
           "start": "2026-12-23",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-23",
@@ -27541,7 +27597,7 @@
         {
           "start": "2026-10-21",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-21",
@@ -28167,7 +28223,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -28597,7 +28653,7 @@
         {
           "start": "2026-12-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-29",
@@ -28624,7 +28680,7 @@
         {
           "start": "2026-10-25",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-10-25",
@@ -29264,7 +29320,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-11",
@@ -30216,7 +30272,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-17",
@@ -30868,7 +30924,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -30895,7 +30951,7 @@
         {
           "start": "2026-11-02",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-02",
@@ -31090,7 +31146,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -31235,7 +31291,7 @@
         {
           "start": "2026-11-19",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-19",
@@ -31472,7 +31528,7 @@
         {
           "start": "2026-12-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-29",
@@ -31798,7 +31854,7 @@
         {
           "start": "2026-12-24",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-24",
@@ -31950,7 +32006,7 @@
         {
           "start": "2026-11-20",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-20",
@@ -32242,7 +32298,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-17",
@@ -32511,7 +32567,7 @@
         {
           "start": "2026-11-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-11",
@@ -32719,7 +32775,7 @@
         {
           "start": "2026-11-12",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-12",
@@ -33046,7 +33102,7 @@
         {
           "start": "2026-11-25",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-25",
@@ -33254,7 +33310,7 @@
         {
           "start": "2026-12-30",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-30",
@@ -33309,7 +33365,7 @@
         {
           "start": "2026-12-14",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-14",
@@ -33337,6 +33393,13 @@
               "at": "2026-12-24T11:22+02:00",
               "status": "out",
               "return": "Round 20",
+              "comment": "Out indefinitely with foot injury"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T10:50+02:00",
+              "status": "out",
+              "return": "Round 21",
               "comment": "Out indefinitely with foot injury"
             }
           ]
@@ -33496,7 +33559,7 @@
         {
           "start": "2026-12-30",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-30",
@@ -33598,7 +33661,7 @@
         {
           "start": "2026-11-17",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-17",
@@ -33944,7 +34007,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-11",
@@ -34249,7 +34312,7 @@
         {
           "start": "2026-12-30",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-30",
@@ -34475,7 +34538,7 @@
         {
           "start": "2026-11-23",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-11-23",
@@ -34612,7 +34675,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-17",
@@ -34810,7 +34873,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-11",
@@ -35025,7 +35088,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-11",
@@ -35246,7 +35309,7 @@
         {
           "start": "2026-12-18",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-18",
@@ -35439,7 +35502,7 @@
         {
           "start": "2026-12-31",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-31",
@@ -35563,7 +35626,7 @@
         {
           "start": "2026-12-11",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-11",
@@ -35935,7 +35998,7 @@
         {
           "start": "2026-12-17",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-17",
@@ -36228,7 +36291,7 @@
         {
           "start": "2026-12-18",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-18",
@@ -36304,7 +36367,7 @@
         {
           "start": "2026-12-19",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-19",
@@ -36716,7 +36779,7 @@
         {
           "start": "2026-12-28",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-28",
@@ -36750,7 +36813,7 @@
         {
           "start": "2026-12-29",
           "end": null,
-          "lastSeen": "2027-01-01",
+          "lastSeen": "2027-01-02",
           "updates": [
             {
               "date": "2026-12-29",
@@ -36780,5 +36843,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2027-01-01T11:40:34"
+  "updatedAt": "2027-01-02T10:50:58"
 }
