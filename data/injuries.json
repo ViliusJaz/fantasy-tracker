@@ -11712,6 +11712,13 @@
               "status": "uncertain",
               "return": "Round 21",
               "comment": "DNP in Rounds 19-20 (knee pain)"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T17:20+02:00",
+              "status": "uncertain",
+              "return": "Round 21",
+              "comment": "DNP in Rounds 19-20 (knee pain). DNP in domestic league (01.03)"
             }
           ]
         }
@@ -19669,6 +19676,13 @@
               "status": "uncertain",
               "return": "Round 21",
               "comment": "DNP in Round 20 (knee problems)"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T17:20+02:00",
+              "status": "uncertain",
+              "return": "Round 21",
+              "comment": "DNP in Round 20 (knee problems). DNP in domestic league (01.03)."
             }
           ]
         }
@@ -31975,10 +31989,24 @@
               "comment": "Included in 12-man lineup for Round 13. DNP in Round 10-12 (coach's decision)"
             }
           ]
+        },
+        {
+          "start": "2027-01-02",
+          "end": null,
+          "lastSeen": "2027-01-02",
+          "updates": [
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T17:20+02:00",
+              "status": "out",
+              "return": "Round 21",
+              "comment": "Out for at least a week (Hamstring)."
+            }
+          ]
         }
       ],
       "name": "Kyle Allman",
-      "club": "Partizan Mozzart Bet Belgrade"
+      "club": "Partizan Mozzart Bet"
     },
     "21015": {
       "episodes": [
@@ -36227,7 +36255,22 @@
       "club": "Dubai Basketball"
     },
     "37474": {
-      "episodes": [],
+      "episodes": [
+        {
+          "start": "2027-01-02",
+          "end": null,
+          "lastSeen": "2027-01-02",
+          "updates": [
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T17:20+02:00",
+              "status": "uncertain",
+              "return": "Round 21",
+              "comment": "DNP in domestic league (01.03)"
+            }
+          ]
+        }
+      ],
       "name": "Arijan Lakic",
       "club": "Partizan Mozzart Bet"
     },
@@ -36864,5 +36907,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2027-01-02T16:06:50"
+  "updatedAt": "2027-01-02T17:20:11"
 }
