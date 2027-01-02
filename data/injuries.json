@@ -13654,7 +13654,7 @@
         },
         {
           "start": "2026-12-20",
-          "end": null,
+          "end": "2027-01-02",
           "lastSeen": "2027-01-02",
           "updates": [
             {
@@ -13705,6 +13705,13 @@
               "status": "out",
               "return": "Round 21",
               "comment": "Deregistered from EuroLeague roster (01.01), loaned to Joventut"
+            },
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T16:06+02:00",
+              "status": "ready",
+              "return": "",
+              "comment": "Išbrauktas iš traumų sąrašo"
             }
           ]
         }
@@ -36481,6 +36488,20 @@
               "comment": "Included in 12-man roster after missing Sunday's ACB League game due to left ankle sprain"
             }
           ]
+        },
+        {
+          "start": "2027-01-02",
+          "end": null,
+          "lastSeen": "2027-01-02",
+          "updates": [
+            {
+              "date": "2027-01-02",
+              "at": "2027-01-02T16:06+02:00",
+              "status": "uncertain",
+              "return": "Round 21",
+              "comment": "DNP in domestic league (sprained left ankle)"
+            }
+          ]
         }
       ],
       "name": "TJ Shorts II",
@@ -36843,5 +36864,5 @@
       "club": "LDLC ASVEL Villeurbanne"
     }
   },
-  "updatedAt": "2027-01-02T10:50:58"
+  "updatedAt": "2027-01-02T16:06:50"
 }
